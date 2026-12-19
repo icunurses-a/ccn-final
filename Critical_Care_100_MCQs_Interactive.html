@@ -1,0 +1,922 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="midnight" data-font="sans">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Critical Care Nursing — 100 MCQs Interactive Mastery Studio</title>
+<script type="text/javascript" src="https://gc.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=TjhCERblL3F0jB_dssmHFpkQ87EQq-w4evG3pc2u_IkFLfFbbPc0WaIeQtBbKrE8PMDu7jP9nY4T0k3xAk_U38nzmVJgtRnv-itBDmajBNbfTqaC9v0RfMpfEDoLdihVJryBvsW6sPB1vqkn9g-DKhjqtlTqrXErBtaqr0xlDKK5XoZ-kSUWxnmrv3IYb80AEocvpWrrhkW27I1UcBpAuXxcUEwFzU9oXgpEURHlCWSupBM_AqNX_TlIDIbTbB1_e-iVooFrq5ABsAWL3OYiVz1zVkPvl6_QYTGHpNEkHvDL5zKRiNo7A8BtuHvWbYXMGLfqnIk8rOEz5lInispayjIt6UJOVv8djQkRI96oFyQ" charset="UTF-8"></script><link rel="stylesheet" crossorigin="anonymous" href="https://gc.kis.v2.scr.kaspersky-labs.com/E3E8934C-235A-4B0E-825A-35A08381A191/abn/main.css?attr=aHR0cHM6Ly9jb250cmlidXRpb24udXNlcmNvbnRlbnQuZ29vZ2xlLmNvbS9kb3dubG9hZD9jPUNneGlZWEprWDNOMGIzSmhaMlVTVUJJTmNtVnpjRzl1YzJWZlpHRjBZUm9fQ2pBME1UZzVPRGd5TTJVMU56UmxOamRqTURBd05qWXlaalkxTW1ZNFlqUTNNVEEwWVRRM05XRTVOVEF4T1RReVpXRVNDeElIRVAzZ3B1TGFCeGdCJmZpbGVuYW1lPUNyaXRpY2FsX0NhcmVfMTAwX01DUXNfSW50ZXJhY3RpdmUuaHRtbCZvcGk9MTAzMTM1MDUw"/><style>
+  :root {
+    --bg: #0f172a;
+    --bg-elev: #1e293b;
+    --bg-card: #1e293b;
+    --border: #334155;
+    --text: #f1f5f9;
+    --text-muted: #94a3b8;
+    --accent: #38bdf8;
+    --accent-hover: #0ea5e9;
+    --success: #10b981;
+    --success-bg: rgba(16, 185, 129, 0.14);
+    --danger: #f43f5e;
+    --danger-bg: rgba(244, 63, 94, 0.14);
+    --warning: #f59e0b;
+    --warning-bg: rgba(245, 158, 11, 0.14);
+    --shadow: 0 10px 30px rgba(0,0,0,0.35);
+    --radius: 14px;
+    --font-size: 16px;
+    --font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, system-ui, sans-serif;
+  }
+  [data-theme="light"] {
+    --bg: #f8fafc; --bg-elev: #ffffff; --bg-card: #ffffff; --border: #e2e8f0;
+    --text: #0f172a; --text-muted: #64748b; --accent: #0284c7; --accent-hover: #0369a1;
+    --shadow: 0 8px 24px rgba(15,23,42,0.08);
+  }
+  [data-theme="clinical"] {
+    --bg: #f0f9ff; --bg-elev: #ffffff; --bg-card: #ffffff; --border: #bae6fd;
+    --text: #0c4a6e; --text-muted: #0369a1; --accent: #0d9488; --accent-hover: #0f766e;
+    --shadow: 0 8px 24px rgba(12,74,110,0.08);
+  }
+  [data-theme="sepia"] {
+    --bg: #f5efe6; --bg-elev: #fbf7f0; --bg-card: #fbf7f0; --border: #dfd3c3;
+    --text: #3e2723; --text-muted: #6d4c41; --accent: #b45309; --accent-hover: #92400e;
+    --shadow: 0 8px 24px rgba(62,39,35,0.08);
+  }
+  [data-theme="emerald"] {
+    --bg: #022c22; --bg-elev: #064e3b; --bg-card: #064e3b; --border: #047857;
+    --text: #ecfdf5; --text-muted: #a7f3d0; --accent: #34d399; --accent-hover: #10b981;
+    --shadow: 0 10px 30px rgba(0,0,0,0.4);
+  }
+  [data-theme="oled"] {
+    --bg: #000000; --bg-elev: #111111; --bg-card: #0a0a0a; --border: #262626;
+    --text: #fafafa; --text-muted: #a3a3a3; --accent: #60a5fa; --accent-hover: #3b82f6;
+    --shadow: none;
+  }
+  [data-font="serif"] { --font-family: Georgia, "Times New Roman", serif; }
+  [data-font="mono"] { --font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    background: var(--bg); color: var(--text); font-family: var(--font-family);
+    font-size: var(--font-size); line-height: 1.55; min-height: 100vh;
+    transition: background 0.25s ease, color 0.25s ease;
+    overflow-x: hidden;
+  }
+  button, select, input { font-family: inherit; color: inherit; }
+
+  /* Progress Bar */
+  .top-progress {
+    position: fixed; top: 0; left: 0; right: 0; height: 4px; background: var(--border); z-index: 900;
+  }
+  .top-progress-fill {
+    height: 100%; width: 0%; background: linear-gradient(90deg, var(--accent), var(--success));
+    transition: width 0.35s cubic-bezier(.4,0,.2,1);
+  }
+
+  /* Header */
+  header {
+    position: sticky; top: 4px; z-index: 800;
+    background: var(--bg-elev); border-bottom: 1px solid var(--border);
+    padding: 10px 16px; display: flex; flex-wrap: wrap; align-items: center;
+    justify-content: space-between; gap: 10px; backdrop-filter: blur(8px);
+  }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 1.05rem; }
+  .brand-badge {
+    background: var(--accent); color: #fff; font-size: 0.72rem; padding: 2px 8px;
+    border-radius: 999px; font-weight: 700; letter-spacing: 0.4px;
+  }
+  .toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+  .btn, select.ctrl {
+    background: var(--bg); border: 1px solid var(--border); border-radius: 9px;
+    padding: 6px 11px; font-size: 0.85rem; cursor: pointer; display: inline-flex;
+    align-items: center; gap: 5px; transition: all 0.15s ease;
+  }
+  .btn:hover, select.ctrl:hover { border-color: var(--accent); }
+  .btn.active { background: var(--accent); color: #fff; border-color: var(--accent); font-weight: 600; }
+  .btn.primary { background: var(--accent); color: #fff; border-color: var(--accent); font-weight: 600; }
+  .btn.primary:hover { background: var(--accent-hover); }
+
+  /* Stats Strip */
+  .stats-bar {
+    max-width: 1120px; margin: 14px auto 0; padding: 0 16px;
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(125px, 1fr)); gap: 8px;
+  }
+  .stat-pill {
+    background: var(--bg-elev); border: 1px solid var(--border); border-radius: 12px;
+    padding: 9px 12px; display: flex; justify-content: space-between; align-items: center;
+    font-size: 0.82rem;
+  }
+  .stat-pill strong { font-size: 1rem; color: var(--accent); }
+
+  /* Filter & Mode Bar */
+  .controls-panel {
+    max-width: 1120px; margin: 12px auto 0; padding: 0 16px;
+    display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between;
+  }
+  .control-group { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+
+  /* Main Container */
+  main { max-width: 1120px; margin: 14px auto 90px; padding: 0 16px; }
+
+  /* Question Card */
+  .q-card {
+    background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius);
+    padding: 20px; box-shadow: var(--shadow); margin-bottom: 16px; position: relative;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+    animation: fadeIn 0.22s ease;
+  }
+  @keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+  .q-card.correct-state { border-color: var(--success); }
+  .q-card.wrong-state { border-color: var(--danger); }
+
+  .q-meta {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+    gap: 8px; margin-bottom: 12px; font-size: 0.8rem; color: var(--text-muted);
+  }
+  .badges { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .badge {
+    padding: 2px 9px; border-radius: 999px; border: 1px solid var(--border);
+    background: var(--bg); font-weight: 600; font-size: 0.75rem;
+  }
+  .badge.core { color: var(--accent); border-color: var(--accent); }
+  .badge.add { color: var(--warning); border-color: var(--warning); }
+  .badge.due { background: var(--warning-bg); color: var(--warning); border-color: var(--warning); }
+
+  .q-title { font-size: 1.15rem; font-weight: 700; margin-bottom: 16px; line-height: 1.5; }
+  .options { display: grid; gap: 10px; }
+  .opt-btn {
+    text-align: left; width: 100%; background: var(--bg); border: 1.5px solid var(--border);
+    border-radius: 11px; padding: 12px 14px; font-size: 0.98rem; cursor: pointer;
+    display: flex; align-items: center; gap: 12px; transition: all 0.16s ease;
+  }
+  .opt-btn:hover:not(:disabled) { border-color: var(--accent); transform: translateX(3px); }
+  .opt-letter {
+    width: 30px; height: 30px; border-radius: 8px; background: var(--bg-elev);
+    border: 1px solid var(--border); display: inline-flex; align-items: center;
+    justify-content: center; font-weight: 800; font-size: 0.88rem; flex-shrink: 0;
+  }
+  .opt-btn.selected { border-color: var(--accent); background: rgba(56,189,248,0.12); }
+  .opt-btn.correct { border-color: var(--success); background: var(--success-bg); color: var(--text); }
+  .opt-btn.correct .opt-letter { background: var(--success); color: #fff; border-color: var(--success); }
+  .opt-btn.wrong { border-color: var(--danger); background: var(--danger-bg); }
+  .opt-btn.wrong .opt-letter { background: var(--danger); color: #fff; border-color: var(--danger); }
+
+  .feedback-box {
+    margin-top: 14px; padding: 12px 14px; border-radius: 11px;
+    border-left: 4px solid var(--accent); background: var(--bg); font-size: 0.9rem;
+    display: none;
+  }
+  .feedback-box.show { display: block; animation: fadeIn 0.2s ease; }
+  .feedback-box.ok { border-left-color: var(--success); }
+  .feedback-box.bad { border-left-color: var(--danger); }
+  .yellow-ref {
+    margin-top: 8px; padding: 8px 10px; border-radius: 8px;
+    background: var(--warning-bg); border: 1px solid rgba(245,158,11,0.35);
+    font-size: 0.84rem; color: var(--text);
+  }
+  .srs-row {
+    margin-top: 10px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: 0.8rem;
+  }
+
+  .q-footer {
+    margin-top: 16px; display: flex; flex-wrap: wrap; justify-content: space-between;
+    align-items: center; gap: 8px;
+  }
+
+  /* Grid View */
+  .grid-view {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 12px;
+  }
+  .grid-view .q-card { padding: 14px; margin-bottom: 0; }
+  .grid-view .q-title { font-size: 0.96rem; margin-bottom: 10px; }
+  .grid-view .opt-btn { padding: 8px 10px; font-size: 0.86rem; }
+
+  /* Flashcard View */
+  .flashcard-wrap { perspective: 1200px; max-width: 720px; margin: 12px auto; }
+  .flashcard {
+    position: relative; width: 100%; min-height: 300px; cursor: pointer;
+    transform-style: preserve-3d; transition: transform 0.55s cubic-bezier(.4,.2,.2,1);
+  }
+  .flashcard.flipped { transform: rotateY(180deg); }
+  .fc-face {
+    position: absolute; inset: 0; backface-visibility: hidden;
+    background: var(--bg-card); border: 2px solid var(--border); border-radius: var(--radius);
+    padding: 28px; display: flex; flex-direction: column; justify-content: center;
+    align-items: center; text-align: center; box-shadow: var(--shadow);
+  }
+  .fc-back { transform: rotateY(180deg); border-color: var(--success); }
+
+  /* Compact Navigator Drawer / Grid */
+  .nav-grid {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(36px, 1fr)); gap: 5px;
+    margin-top: 12px; background: var(--bg-elev); padding: 12px; border-radius: var(--radius);
+    border: 1px solid var(--border);
+  }
+  .nav-dot {
+    height: 34px; border-radius: 7px; border: 1px solid var(--border); background: var(--bg);
+    font-size: 0.78rem; font-weight: 700; cursor: pointer; display: flex;
+    align-items: center; justify-content: center; position: relative;
+  }
+  .nav-dot.current { outline: 2px solid var(--accent); outline-offset: 1px; }
+  .nav-dot.ok { background: var(--success); color: #fff; border-color: var(--success); }
+  .nav-dot.bad { background: var(--danger); color: #fff; border-color: var(--danger); }
+  .nav-dot.flagged::after {
+    content: ""; position: absolute; top: 2px; right: 2px; width: 6px; height: 6px;
+    border-radius: 50%; background: var(--warning);
+  }
+
+  /* Laser Pointer & Drawing Canvas */
+  #draw-canvas {
+    position: fixed; inset: 0; width: 100vw; height: 100vh;
+    z-index: 950; pointer-events: none;
+  }
+  #draw-canvas.drawing { pointer-events: auto; cursor: crosshair; }
+  #laser-dot {
+    position: fixed; width: 14px; height: 14px; border-radius: 50%;
+    background: #ff1744; box-shadow: 0 0 12px 5px rgba(255,23,68,0.8), 0 0 28px 10px rgba(255,23,68,0.45);
+    pointer-events: none; z-index: 9999; transform: translate(-50%, -50%);
+    display: none;
+  }
+
+  /* Confetti Canvas */
+  #confetti-canvas { position: fixed; inset: 0; pointer-events: none; z-index: 960; }
+
+  /* Floating Tool Dock for Pen/Laser */
+  .pen-dock {
+    position: fixed; bottom: 16px; left: 50%; transform: translateX(-50%);
+    background: var(--bg-elev); border: 1px solid var(--border); border-radius: 999px;
+    padding: 6px 12px; display: flex; align-items: center; gap: 6px;
+    box-shadow: var(--shadow); z-index: 970; flex-wrap: nowrap; max-width: 96vw; overflow-x: auto;
+  }
+  .color-dot {
+    width: 18px; height: 18px; border-radius: 50%; border: 2px solid transparent; cursor: pointer;
+  }
+  .color-dot.active { border-color: #fff; transform: scale(1.2); }
+
+  /* Modal */
+  .modal-backdrop {
+    position: fixed; inset: 0; background: rgba(0,0,0,0.6); z-index: 1000;
+    display: none; align-items: center; justify-content: center; padding: 16px;
+  }
+  .modal-backdrop.open { display: flex; }
+  .modal {
+    background: var(--bg-elev); border: 1px solid var(--border); border-radius: var(--radius);
+    max-width: 680px; width: 100%; max-height: 88vh; overflow-y: auto; padding: 22px;
+    box-shadow: var(--shadow);
+  }
+  .bar-chart { display: grid; gap: 8px; margin-top: 12px; }
+  .bar-row { display: grid; grid-template-columns: 160px 1fr 64px; gap: 8px; align-items: center; font-size: 0.84rem; }
+  .bar-track { height: 12px; background: var(--bg); border-radius: 999px; overflow: hidden; border: 1px solid var(--border); }
+  .bar-fill { height: 100%; background: var(--accent); transition: width 0.4s ease; }
+
+  @media (max-width: 640px) {
+    .bar-row { grid-template-columns: 110px 1fr 54px; }
+    .q-title { font-size: 1.04rem; }
+  }
+</style>
+</head>
+<body>
+<div class="top-progress"><div class="top-progress-fill" id="progressFill"></div></div>
+<canvas id="draw-canvas"></canvas>
+<canvas id="confetti-canvas"></canvas>
+<div id="laser-dot"></div>
+
+<header>
+  <div class="brand">
+    <span>🩺 Critical Care Nursing</span>
+    <span class="brand-badge">100 MCQs</span>
+  </div>
+  <div class="toolbar">
+    <select class="ctrl" id="themeSel" title="Theme">
+      <option value="midnight">🌙 Midnight</option>
+      <option value="light">☀️ Light</option>
+      <option value="clinical">🏥 Clinical Teal</option>
+      <option value="sepia">📜 Sepia</option>
+      <option value="emerald">🌿 Emerald</option>
+      <option value="oled">🖤 OLED Black</option>
+    </select>
+    <select class="ctrl" id="fontSel" title="Font Style">
+      <option value="sans">Sans</option>
+      <option value="serif">Serif</option>
+      <option value="mono">Mono</option>
+    </select>
+    <button class="btn" id="fontDec" title="Smaller text">A-</button>
+    <button class="btn" id="fontInc" title="Larger text">A+</button>
+    <button class="btn active" id="soundBtn" title="Audio Effects">🔊 Sound</button>
+    <button class="btn" id="ttsBtn" title="Read Question Aloud">🗣️ Read</button>
+    <button class="btn" id="formulasBtn" title="Formulas">📐 Formulas</button>
+    <button class="btn" id="statsBtn" title="Analytics">📊 Analytics</button>
+  </div>
+</header>
+
+<section class="stats-bar">
+  <div class="stat-pill"><span>Score</span><strong id="stScore">0 / 0</strong></div>
+  <div class="stat-pill"><span>Accuracy</span><strong id="stAcc">0%</strong></div>
+  <div class="stat-pill"><span>Streak</span><strong id="stStreak">0 🔥</strong></div>
+  <div class="stat-pill"><span>Timer</span><strong id="stTimer">00:00</strong></div>
+  <div class="stat-pill"><span>Due (SRS)</span><strong id="stDue">0</strong></div>
+  <div class="stat-pill"><span>Flagged</span><strong id="stFlag">0 🚩</strong></div>
+</section>
+
+<section class="controls-panel">
+  <div class="control-group">
+    <select class="ctrl" id="topicSel"><option value="ALL">All Topics (100)</option></select>
+    <select class="ctrl" id="filterSel">
+      <option value="ALL">All Questions</option>
+      <option value="CORE">Core (1–80)</option>
+      <option value="ADD">Additional (81–100)</option>
+      <option value="UNANSWERED">Unanswered</option>
+      <option value="WRONG">Incorrect Only</option>
+      <option value="FLAGGED">Flagged 🚩</option>
+      <option value="DUE">SRS Due Today</option>
+    </select>
+    <button class="btn" id="shuffleBtn">🔀 Shuffle</button>
+  </div>
+  <div class="control-group">
+    <select class="ctrl" id="modeSel">
+      <option value="practice">💡 Practice Mode</option>
+      <option value="exam">⏱️ Exam Mode</option>
+    </select>
+    <select class="ctrl" id="viewSel">
+      <option value="single">📄 Single Card</option>
+      <option value="list">📜 All List</option>
+      <option value="grid">⊞ Grid View</option>
+      <option value="flashcard">🗂️ Flashcards</option>
+    </select>
+    <button class="btn" id="toggleNavBtn">🗺️ Map</button>
+    <button class="btn" id="resetBtn">♻️ Reset</button>
+  </div>
+</section>
+
+<main>
+  <div id="navGrid" class="nav-grid" style="display:none;"></div>
+  <div id="stage"></div>
+</main>
+
+<!-- Floating Laser & Precision Pen Dock -->
+<div class="pen-dock" title="Precision Laser & Annotation Tools">
+  <button class="btn active" id="toolCursor" title="Normal Cursor (Esc)">🖱️</button>
+  <button class="btn" id="toolLaser" title="Laser Pointer (L)">🔴 Laser</button>
+  <button class="btn" id="toolPen" title="Precision Pen (P)">✒️ Pen</button>
+  <button class="btn" id="toolHL" title="Highlighter (H)">🖍️ Highlight</button>
+  <button class="btn" id="toolErase" title="Eraser">🧽</button>
+  <div class="color-dot active" data-color="#ff1744" style="background:#ff1744"></div>
+  <div class="color-dot" data-color="#facc15" style="background:#facc15"></div>
+  <div class="color-dot" data-color="#38bdf8" style="background:#38bdf8"></div>
+  <div class="color-dot" data-color="#10b981" style="background:#10b981"></div>
+  <button class="btn" id="toolUndo" title="Undo Stroke">↩️</button>
+  <button class="btn" id="toolClear" title="Clear Canvas">🗑️</button>
+</div>
+
+<!-- Analytics Modal -->
+<div class="modal-backdrop" id="statsModal">
+  <div class="modal">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+      <h3>📊 Topic Mastery & Performance</h3>
+      <button class="btn" onclick="closeModal('statsModal')">✖ Close</button>
+    </div>
+    <p style="font-size:0.88rem;color:var(--text-muted);" id="analyticsSummary"></p>
+    <div class="bar-chart" id="topicChart"></div>
+  </div>
+</div>
+
+<!-- Formulas Modal -->
+<div class="modal-backdrop" id="formulasModal">
+  <div class="modal">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+      <h3>📐 Key Critical Care Formulas</h3>
+      <button class="btn" onclick="closeModal('formulasModal')">✖ Close</button>
+    </div>
+    <div style="display:grid;gap:12px;">
+      <div class="yellow-ref">
+        <strong>Cerebral Perfusion Pressure (CPP):</strong><br>
+        <code>CPP = MAP − ICP</code><br>
+        Normal ICP: 5–15 mmHg | Example (Q11): 90 − 18 = <strong>72 mmHg</strong>.
+      </div>
+      <div class="yellow-ref">
+        <strong>Minute Ventilation (MV):</strong><br>
+        <code>MV = RR × VT</code><br>
+        Example (Q20): 12 breaths/min × 500 mL = 6,000 mL/min = <strong>6 L/min</strong>.
+      </div>
+      <div class="yellow-ref">
+        <strong>Key Thresholds from Lectures:</strong><br>
+        • ARDSNet Plateau Pressure: &lt; 30 cm H2O | VT: &lt; 6 mL/kg PBW<br>
+        • Shock MAP threshold: &lt; 60 mmHg | Oliguria: &lt; 400 mL/24 hr<br>
+        • VAP timing: ≥ 48 hrs mechanical ventilation | HOB during feeding: 30–45°<br>
+        • Long-term PSV weaning targets: FiO2 ≤ 40%, PSV ≤ 10 cm H2O, PEEP ≤ 5 cm H2O
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+const ALL_QUESTIONS = [{"id": 1, "week": "W6", "topic": "Respiratory failure", "slide": "Slide 5", "category": "Core", "question": "Which finding best illustrates the impaired gas exchange described in acute respiratory failure?", "options": {"A": "PaO2 of 45 mmHg", "B": "PaO2 of 100 mmHg", "C": "PaO2 of 95 mmHg", "D": "PaO2 of 85 mmHg"}, "answer": "A", "yellow_ref": "Acute respiratory failure is defined as the rapid onset of inadequate gas exchange, demonstrated by hypoxemia in which PaO2 is 50mm Hg or less, e.g PaO2 45 mmHg"}, {"id": 2, "week": "W6", "topic": "Respiratory failure", "slide": "Slide 12", "category": "Core", "question": "Which behavior may signal developing acute respiratory failure in a severely hypoventilating patient?", "options": {"A": "Restlessness and confusion", "B": "Faster recall of recent events", "C": "Improved concentration", "D": "Calm and sustained alertness"}, "answer": "A", "yellow_ref": "(Sever hypoventilation) The most clinical findings in a patient developing acute respiratory failure is Restlessness and confusion"}, {"id": 3, "week": "W6", "topic": "Respiratory failure", "slide": "Slide 15", "category": "Core", "question": "A patient with severe hypercapnia has a flapping hand tremor. What is this sign called?", "options": {"A": "Aphasia", "B": "Anisocoria", "C": "Ataxia", "D": "Asterixis"}, "answer": "D", "yellow_ref": "Asterixis is neurological signs is commonly associated with sever hypercapnic and presents as a flapping tremors of the hands"}, {"id": 4, "week": "W6", "topic": "Respiratory failure", "slide": "Slide 18", "category": "Core", "question": "Which pair of symptoms does the lecture associate with CO2 retention?", "options": {"A": "Dyspnea and headache", "B": "Thirst and polyuria", "C": "Flank pain and dysuria", "D": "Jaundice and itching"}, "answer": "A", "yellow_ref": "b. Clinical manifestations of hypercapnia include: Dyspnea and headache (the cardinal symptoms of hypercapnia=important and primary symptoms)"}, {"id": 5, "week": "W6", "topic": "Respiratory failure", "slide": "Slide 29", "category": "Core", "question": "Which infection is identified as a direct lung injury that can precipitate ARDS?", "options": {"A": "Cellulitis", "B": "Cystitis", "C": "Pneumonia", "D": "Meningitis"}, "answer": "C", "yellow_ref": "A common direct condition cause ARDS is Pneumonia"}, {"id": 6, "week": "W6", "topic": "Respiratory failure", "slide": "Slide 31", "category": "Core", "question": "Which oxygenation pattern is characteristic of severe ARDS?", "options": {"A": "Hypoxemia persists despite supplemental oxygen", "B": "Oxygenation improves only when oxygen is withdrawn", "C": "Oxygenation stays normal throughout", "D": "Hypoxemia resolves immediately on room air"}, "answer": "A", "yellow_ref": "The most characteristics of ARDS is Sever hypoxemia not corrected with supplemental oxygen"}, {"id": 7, "week": "W6", "topic": "Respiratory failure", "slide": "Slide 40", "category": "Core", "question": "Which combination is consistent with lung-protective ventilation?", "options": {"A": "Fixed maximal oxygen and no PEEP", "B": "High tidal volume and zero PEEP", "C": "Low tidal volume and adequate PEEP", "D": "High tidal volume and unrestricted pressure"}, "answer": "C", "yellow_ref": "Lung-protective ventilation strategies limit ventilator-induced lung injury (VILI); these include low tidal volumes (less than 6 mL/kg predicted body weight), the use of adequate positive end-expiratory pressure (PEEP) to reduce the risk of using a high FiO2 and precipitating oxygen toxicity, and limiting plateau pressures to 30 cm H2O."}, {"id": 8, "week": "W6", "topic": "Respiratory failure", "slide": "Slide 41", "category": "Core", "question": "Which position may improve pulmonary drainage and oxygenation in ARDS?", "options": {"A": "Supine", "B": "Lithotomy", "C": "Trendelenburg", "D": "Prone"}, "answer": "D", "yellow_ref": "Prone positioning improves pulmonary gas exchange facilitates pulmonary drainage Prone positioning may improve oxygenation in pt with ARDS"}, {"id": 9, "week": "W6", "topic": "Respiratory failure", "slide": "Slide 43", "category": "Core", "question": "Which action helps maintain an artificial airway during prone positioning?", "options": {"A": "Remove the tube depth marking", "B": "Secure the endotracheal tube", "C": "Loosen the tube fixation", "D": "Disconnect the breathing circuit routinely"}, "answer": "B", "yellow_ref": "5. Protect and maintain the patient’s airway. • Secure endotracheal tube. Apply in-line suction if not already in place. 6. Use safety precautions to ensure body position will be maintained during the prone positioning procedure. 7. Administer adequate sedation and analgesic medication. 8. Complete the procedure as per protocol. Note: Risks for inadvertent extubation or line displacement are high during the procedure. 9. Assess, evaluate, and mon..."}, {"id": 10, "week": "W7", "topic": "ICP and coma", "slide": "Slide 18", "category": "Core", "question": "Which ICP reading falls within the lecture’s normal range of 5–15 mmHg?", "options": {"A": "24 mmHg", "B": "12 mmHg", "C": "30 mmHg", "D": "19 mmHg"}, "answer": "B", "yellow_ref": "Normal ICP IS 5-15mmHg"}, {"id": 11, "week": "W7", "topic": "ICP and coma", "slide": "Slide 19", "category": "Core", "question": "MAP is 90 mmHg and ICP is 18 mmHg. What is the cerebral perfusion pressure?", "options": {"A": "18 mmHg", "B": "90 mmHg", "C": "72 mmHg", "D": "108 mmHg"}, "answer": "C", "yellow_ref": "The perfusion pressure to the brain is known as cerebral perfusion pressure (CPP) and can be demonstrated as a relationship between mean arterial pressure (MAP) and ICP. CPP = MAP − ICP"}, {"id": 12, "week": "W7", "topic": "ICP and coma", "slide": "Slide 30", "category": "Core", "question": "In the slide’s example of ICP at 24 mmHg, which prescribed IV solution is used to reduce cerebral edema?", "options": {"A": "Hypertonic saline", "B": "Hypotonic saline", "C": "Sterile water", "D": "Half-normal saline"}, "answer": "A", "yellow_ref": "When ICP is 24 mmHg , administer IV hypertonic saline to reduce cerebral edema and lower ICP"}, {"id": 13, "week": "W7", "topic": "ICP and coma", "slide": "Slide 34", "category": "Core", "question": "Which two agents are paired in the discussion of osmotic therapy for elevated ICP?", "options": {"A": "Albumin and insulin", "B": "Naloxone and atropine", "C": "Mannitol and hypertonic saline", "D": "Heparin and aspirin"}, "answer": "C", "yellow_ref": "the intravascular space. mannitol and hypertonic saline"}, {"id": 14, "week": "W7", "topic": "ICP and coma", "slide": "Slide 36", "category": "Core", "question": "Which position supports cerebral venous drainage in the lecture example?", "options": {"A": "Head rotated, bed flat", "B": "Head down, neck extended", "C": "Head neutral, bed elevated 20–30°", "D": "Neck flexed, bed elevated 20°"}, "answer": "C", "yellow_ref": "Keeping the patient’s head in a neutral alignment Ensuring the bed is kept at a 20–30° angle allows gravity to assist in venous drainage and reduce ICP."}, {"id": 15, "week": "W7", "topic": "ICP and coma", "slide": "Slide 37", "category": "Core", "question": "Where is adhesive fabric tape placed to secure the ETT while limiting interference with cerebral venous return?", "options": {"A": "Across the nostrils", "B": "Over the eyelids", "C": "Around the neck", "D": "On the cheeks"}, "answer": "D", "yellow_ref": "Patient with elevated ICP requires endotracheal tube fixation. The nurse should secure the ETT with adhesive fabric tape to cheeks to minimize interference with cerebral venous drainage.."}, {"id": 16, "week": "W7", "topic": "ICP and coma", "slide": "Slide 46", "category": "Core", "question": "A comatose patient becomes responsive after naloxone. Which cause does this suggest?", "options": {"A": "Opioid overdose", "B": "Insulin overdose", "C": "Benzodiazepine overdose", "D": "Carbon monoxide exposure"}, "answer": "A", "yellow_ref": "Opiods overdose condition happens when the comatose patient naloxone , the patient becomes responsive"}, {"id": 17, "week": "W7", "topic": "ICP and coma", "slide": "Slide 52", "category": "Core", "question": "Why might a comatose patient need lubricating eye drops?", "options": {"A": "The pupils may be unequal", "B": "The gag reflex may be absent", "C": "The cough reflex may be weak", "D": "The blink reflex may be absent"}, "answer": "D", "yellow_ref": "The blink reflex is often absent in a patient in coma., INSTILL lubricating eye drops tape the eyelids closed to prevent corneal dryings The eyelids may be flaccid and may depend on body positioning to remain in a closed position, and edema may prevent complete closure. Result in drying and ulceration of the cornea, which can lead to permanent scarring and blindness. Two interventions that are commonly used to protect the eyes are instilling sali..."}, {"id": 18, "week": "L8", "topic": "Mechanical ventilation II", "slide": "Slide 9", "category": "Core", "question": "What does lung compliance describe?", "options": {"A": "Resistance to airflow", "B": "Volume of dead space", "C": "Ease of lung expansion", "D": "Frequency of breathing"}, "answer": "C", "yellow_ref": "Compliance → The ability of the lungs to distend or stretch. It is often compared to a balloon. Normal lung compliance is around 100 mL/cm H2O in healthy individuals on a ventilator. Reduced lung compliance (due to conditions like inflammation, fibrosis, or edema) requires more force to inflate the lungs. Diseased lungs (e.g., ARDS, sarcoidosis) have much lower compliance, ranging from 20 to 30 mL/cm H2O, indicating severely compromised lung func..."}, {"id": 19, "week": "L8", "topic": "Mechanical ventilation II", "slide": "Slide 11", "category": "Core", "question": "Which setting specifies the volume delivered with each breath?", "options": {"A": "Minute ventilation", "B": "Inspiratory time", "C": "Tidal volume", "D": "Respiratory rate"}, "answer": "C", "yellow_ref": "Tidal Volume (Vt) is the number of mL of air to be delivered with each breath is set by the clinician. In the past, the used Vt were ranged from 10 to 15 mL/Kg of body weight. However, To avoid Ventilator-Induced Lung Injury and Ventilator-associated lung injury (VILI/VALI) that leads to lung damage from large VT, a lower Vt of 5 to 8 mL/Kg is recommended."}, {"id": 20, "week": "L8", "topic": "Mechanical ventilation II", "slide": "Slide 12", "category": "Core", "question": "A ventilator delivers 12 breaths/min at 500 mL per breath. What is the minute ventilation?", "options": {"A": "4 L/min", "B": "12 L/min", "C": "6 L/min", "D": "8 L/min"}, "answer": "C", "yellow_ref": "Respiratory Rate (RR): Breaths per minute can be directly set on most ventilators. Minute Ventilation (MV) determine alveolar ventilation. MV = Respiratory Rate (RR) × Tidal Volume (VT). In special cases, hypoventilation or hyperventilation is intentionally applied for clinical benefits. In Head Injury: conduct hyperventilation (increase VT and RR to decrease PaCO₂) → Induce respiratory alkalosis → cerebral vasoconstriction → reducing intracrania..."}, {"id": 21, "week": "L8", "topic": "Mechanical ventilation II", "slide": "Slide 13", "category": "Core", "question": "Which setting indicates the oxygen fraction in the gas delivered to the patient?", "options": {"A": "VT", "B": "FiO2", "C": "PEEP", "D": "RR"}, "answer": "B", "yellow_ref": "The FiO2 is the percentage of oxygen in the air delivered to the patient. Nurses must: Monitor and ensure the correct FiO2 is delivered based on ABG values and SaO2 levels. Adjust FiO2 to keep SaO2 above 90% (corresponding to PaO2 > 60 mm Hg). Using FiO2 > 60% for more than 24 hrs increases Oxygen toxicity risk The aim is to keep FiO2 ≤ 60% using alternative strategies to prevent oxygen toxicity (e.g., prone position, PEEP, elevate head of bed, e..."}, {"id": 22, "week": "L8", "topic": "Mechanical ventilation II", "slide": "Slide 14", "category": "Core", "question": "When does PEEP maintain positive airway pressure to help keep alveoli open?", "options": {"A": "Only at peak inspiration", "B": "At the end of expiration", "C": "Only during a voluntary cough", "D": "Only at the start of inspiration"}, "answer": "B", "yellow_ref": "PEEP Function: Maintains lung pressure at the end of expiration to improve oxygenation and prevent alveolar collapse. PEEP level is reduced if the patient has: PaO2 of 80 to 100 mmHg FiO2 of 50% or less Hemodynamically stable Stabilization or improvement of illness"}, {"id": 23, "week": "L8", "topic": "Mechanical ventilation II", "slide": "Slide 15", "category": "Core", "question": "Which set of measurements helps evaluate the effect of PEEP?", "options": {"A": "ABGs, oxygen saturation and compliance", "B": "Urine pH, glucose and ketones", "C": "Bilirubin, albumin and ammonia", "D": "Platelets, INR and clotting time"}, "answer": "A", "yellow_ref": "To evaluate the effectiveness of PEEP, monitor ABG values, SaO2, Compliance, and Hemodynamic pressure (CO, BP). When caring for a patient who is on PEEP: Before any change, record baseline values (ABG, SaO2, cardiac output, BP).PEEP level usually Increase PEEP by 2 to 5 cm H2O Monitor side effects, including hypotension and dysrhythmia (Safety!: if side effects occur, PEEP should be reduced) If the new PEEP level is tolerated, let the patient sta..."}, {"id": 24, "week": "L8", "topic": "Mechanical ventilation II", "slide": "Slide 21", "category": "Core", "question": "Which variable is sustained throughout inspiration in a pressure-targeted breath?", "options": {"A": "Selected arterial CO2 level", "B": "Fixed alveolar oxygen level", "C": "Fixed exhaled volume", "D": "Selected inspiratory pressure"}, "answer": "D", "yellow_ref": "A selected gas pressure (Inspiratory Pressure) is delivered to the patient and sustained throughout the ventilation phase."}, {"id": 25, "week": "L8", "topic": "Mechanical ventilation II", "slide": "Slide 24", "category": "Core", "question": "In volume assist-control, what happens when a patient triggers a breath above the set rate?", "options": {"A": "The mandatory rate resets to zero", "B": "The ventilator delivers the preset tidal volume", "C": "The ventilator ignores the effort", "D": "The ventilator halves the set volume"}, "answer": "B", "yellow_ref": "A mandatory (or “control”) → Respiratory rate is selected. If the patient wishes to breathe faster, the patient can trigger the ventilator and receive a full-volume breath. This mode of ventilation is often used to fully support a patient, such as: 1- Patient first intubated 2- The patient is too weak to perform the work of spontaneous breathing (e.g. when emerging from anesthesia)."}, {"id": 26, "week": "L8", "topic": "Mechanical ventilation II", "slide": "Slide 25", "category": "Core", "question": "What distinguishes SIMV from volume assist-control in the highlighted example?", "options": {"A": "Spontaneous efforts are blocked", "B": "No mandatory breaths are scheduled", "C": "Spontaneous breaths can occur between mandatory breaths", "D": "Every effort triggers a full mandatory breath"}, "answer": "C", "yellow_ref": "The respiratory rate and tidal volume are preset. The patient can take Spontaneous Extra Breaths above the pre-set rate The volume of the patient’s extra breaths may differ from the set tidal volume. Adding pressure support to these extra breaths makes patient’s breathing easier. SIMV is often used for weaning: the ventilator’s breaths are slowly reduced so the patient does more of the breathing."}, {"id": 27, "week": "L8", "topic": "Mechanical ventilation II", "slide": "Slide 27", "category": "Core", "question": "In pressure-controlled ventilation, what happens to tidal volume if compliance falls and driving pressure stays unchanged?", "options": {"A": "It increases with stiffness", "B": "It stays fixed by the volume setting", "C": "It doubles", "D": "It decreases"}, "answer": "D", "yellow_ref": "The PCV mode delivers breaths at a pre-set pressure limit. The inspiratory pressure level, respiratory rate, and inspiratory/expiratory (I: E) ratio must be selected Tidal volume varies with compliance, and airway resistance must be closely monitored. Sedation and non-muscular blocking agents are frequently used because patient-ventilator asynchrony usually results in profound drops in the SaO2. The “unnatural” feeling of this mode often requires..."}, {"id": 28, "week": "L8", "topic": "Mechanical ventilation II", "slide": "Slide 28", "category": "Core", "question": "Which conventional inspiratory-to-expiratory ratio gives twice as much time to expiration as inspiration?", "options": {"A": "3:1", "B": "1:2", "C": "2:1", "D": "1:1"}, "answer": "B", "yellow_ref": "MOST ventilators operate with a short inspiratory time and a long expiratory time (1:2 or 1:3 ratio). Why? To promote venous return and allow air to exit the lungs passively. PCV mode is used with a Long Inspiratory Time: Short Expiratory Time (I: E) ratio (1:1 or 4:1) in patients with ARDS, where compliance decreases, and the risk of barotrauma is high. As expiratory time decreases, the nurse must monitor the development of hyperinflation or aut..."}, {"id": 29, "week": "L8", "topic": "Mechanical ventilation II", "slide": "Slide 29", "category": "Core", "question": "Which mode provides continuous positive airway pressure to a spontaneously breathing patient?", "options": {"A": "Pressure-controlled mandatory ventilation", "B": "Controlled mandatory ventilation", "C": "Volume assist-control", "D": "CPAP"}, "answer": "D", "yellow_ref": "Assists spontaneously breathing patients to improve their oxygenation by elevating the end- expiratory pressure in the lungs throughout the respiratory cycle. Can be used for: Intubated patient → Weaning mode Non-intubated patients → Nocturnal ventilation (nasal/mask CPAP) in patients with obstructive sleep apnea to prevent obstruction of the upper airway and keep it open."}, {"id": 30, "week": "L8", "topic": "Mechanical ventilation II", "slide": "Slide 32", "category": "Core", "question": "What is the purpose of ventilator alarms?", "options": {"A": "Alert staff to developing problems", "B": "Replace bedside assessment", "C": "Automatically document all interventions", "D": "Determine the final diagnosis"}, "answer": "A", "yellow_ref": "Alarm systems are necessary to warn the nurse of developing problems. A nurse or RT must respond to every ventilator alarm, and alarms must never be ignored or disarmed. Nursing or respiratory therapists perform ventilator checks every 2 to 4 hours. Recurrent alarms may alert the clinician to the possibility of an equipment-related issue."}, {"id": 31, "week": "L8", "topic": "Mechanical ventilation II", "slide": "Slide 34", "category": "Core", "question": "A sudden pressure increase occurs with an abrupt decline in lung compliance. Which complication does the slide flag?", "options": {"A": "Hepatic encephalopathy", "B": "Pneumothorax", "C": "Chronic anemia", "D": "Cystitis"}, "answer": "B", "yellow_ref": "Related to Possible Cause Action Patient-related Decrease compliance Suction the patient Increase dynamic pressure Administer inhaled β-agonists. If sudden, evaluate for pneumothorax. Review chest radiograph for ETT placement—may be too high Sedate if the patient is fighting the ventilator or biting the ETT. Ventilator- related Tubing kinked Checking tube Tubing filled with water Empty water into a receptacle: Do not drain back into the humidifie..."}, {"id": 32, "week": "L8", "topic": "Mechanical ventilation II", "slide": "Slide 35", "category": "Core", "question": "Which record should the nurse review when a positive fluid balance may be contributing to hypoxemia?", "options": {"A": "Bowel movement chart", "B": "Intake and output", "C": "Pain medication history", "D": "Vaccination record"}, "answer": "B", "yellow_ref": "Related to Possible Cause Action Patient-related Hypoxemia Secreation Suction the patient and increase FiO2 Increase disease pathology Evaluate patient and chest radiograph. Positive fluid balance Evaluate intake and output. Patient-related Hypocapnia Hypoxia Evaluate ABG values and patient. Increased lung compliance Evaluate potential for weaning. Patient-related Hypercapnia Sedation Fatigue Increase the respiratory rate or VT settings. Ventilat..."}, {"id": 33, "week": "L9", "topic": "Mechanical ventilation III", "slide": "Slide 7", "category": "Core", "question": "How long must a patient have received mechanical ventilation for pneumonia to meet the lecture’s VAP timing criterion?", "options": {"A": "At least 6 hours", "B": "At least 48 hours", "C": "At least 12 hours", "D": "At least 24 hours"}, "answer": "B", "yellow_ref": "VAP is hospital-acquired pneumonia in a patient who has been mechanically ventilated (via ETT or tracheostomy) for at least 48 hours. Patient should be suspected of having VAP if: New or progressive and persistent infiltrates on chest radiograph. Temperature > 100.4°F (38°C). Leukocytosis. At least two of the following: New-onset purulent sputum New cough or dyspnea Bronchial breath sounds Worsening gas exchange"}, {"id": 34, "week": "L9", "topic": "Mechanical ventilation III", "slide": "Slide 8", "category": "Core", "question": "Which sites are targeted by measures to prevent pathogen colonization in the VAP prevention slide?", "options": {"A": "Eyes and ears", "B": "Skin and urinary tract", "C": "Oropharynx and gastrointestinal tract", "D": "Nasal bridge and scalp"}, "answer": "C", "yellow_ref": "Prevent colonization by pathogens of the oropharynx and gastrointestinal tract by basic nursing care: Meticulous handwashing Wearing gloves when suctioning (orally or via ETT/closed-suction devices) Oral Care for Ventilated Patients: Brush teeth at least every 8 hours Use an antimicrobial and alcohol-free mouthwash Apply water-based mouth moisturizer Thorough suctioning of oral and subglottic secretions Use chlorhexidine oral rinse Implement an o..."}, {"id": 35, "week": "L9", "topic": "Mechanical ventilation III", "slide": "Slide 9", "category": "Core", "question": "Unless contraindicated, what head-of-bed angle is recommended during enteral feeding in the lecture?", "options": {"A": "30–45°", "B": "0–5°", "C": "10–15°", "D": "75–90°"}, "answer": "A", "yellow_ref": "Feeding: Elevate HOB 30–45 degrees during enteral feeding (unless contraindicated) Switch to oral tube if endotracheal and gastric tubes is needed >3 days Sinusitis: Reduces the risk of sinusitis, which can lead to bacteremia and sepsis Report signs of sinusitis (fever, purulent nasal drainage) immediately Use ETT with CASS port reduces the VAP incidence during the first week of intubation, and may reduce the overall incidence of VAP."}, {"id": 36, "week": "L9", "topic": "Mechanical ventilation III", "slide": "Slide 11", "category": "Core", "question": "Which term describes lung injury from excessive ventilatory volume?", "options": {"A": "Bronchospasm", "B": "Volutrauma", "C": "Atelectasis", "D": "Pulmonary embolism"}, "answer": "B", "yellow_ref": "Terms used to describe damage to the lungs resulting from prolonged ventilation. Prolonged high levels of oxygen, high volumes, and pressures may lead to loss of surfactant and increased inflammation of the lung parenchyma and alveoli. Other causes for VALI and VILI include Volutrauma"}, {"id": 37, "week": "L9", "topic": "Mechanical ventilation III", "slide": "Slide 12", "category": "Core", "question": "Which plateau pressure meets the highlighted ARDSNet target?", "options": {"A": "40 cm H2O", "B": "28 cm H2O", "C": "31 cm H2O", "D": "35 cm H2O"}, "answer": "B", "yellow_ref": "The ARDSNet (a research network in the U.S.) has developed protocols to protect the lungs from VALI and VILI during mechanical ventilation: Plateau pressures (PP) should be kept lower than 30 cm H2O. Fraction of inspired oxygen (FiO2) should be reduced to 50%. Tidal volume (VT) should be 5-6 mL/kg of ideal body weight or less. Positive End Expiratory Pressure (PEEP) should be maintained to prevent alveolar collapse at the end of expiration."}, {"id": 38, "week": "L9", "topic": "Mechanical ventilation III", "slide": "Slide 13", "category": "Core", "question": "Which change in behavior and consciousness may suggest decreased cardiac output during ventilation?", "options": {"A": "Calm behavior with normal orientation", "B": "Increased alertness after sleep", "C": "Improved attention and recall", "D": "New restlessness and reduced alertness"}, "answer": "D", "yellow_ref": "Decrease Cardiac Output S&S: unexplained restlessness, decreased levels of consciousness, decreased urine output, weak peripheral pulses, slow capillary refill, pallor, fatigue, and chest pain. Management: Increasing fluids to correct the relative hypovolemia usually treats hypotension, and vasopressors may be needed. Decrease fluid balance Complications associated with immobility GI problems: This includes stomach distention, hypomotility and il..."}, {"id": 39, "week": "L9", "topic": "Mechanical ventilation III", "slide": "Slide 15", "category": "Core", "question": "Which assessment most directly checks the goal of clear lung sounds?", "options": {"A": "Check abdominal girth", "B": "Inspect the pupils", "C": "Auscultate both lungs", "D": "Palpate peripheral pulses"}, "answer": "C", "yellow_ref": "A patent airway is maintained. Lungs are clear to auscultation. Auscultate breath sounds every 2 to 4 hours and as needed. Suction as needed for rhonchi, coughing, or oxygen desaturation Hyperoxygenate and hyperventilate before and after each suction Administer bronchodilators and mucolytics as ordered. Perform chest physiotherapy (CPT)"}, {"id": 40, "week": "L9", "topic": "Mechanical ventilation III", "slide": "Slide 19", "category": "Core", "question": "Which action supports the goal of maintaining correct ETT position?", "options": {"A": "Remove all external fixation", "B": "Stabilize the tube securely", "C": "Advance the tube after each turn", "D": "Change insertion depth each hour"}, "answer": "B", "yellow_ref": "ETT will remain in the proper position. Securely stabilize ETT in position; use respiratory therapy expertise for the best method Note and record the “cm ” line on ETT position at lip or teeth. Use patient self-protective devices or sedation per hospital protocol. Evaluate ETT position on chest radiograph daily (by viewing film or by report)."}, {"id": 41, "week": "L9", "topic": "Mechanical ventilation III", "slide": "Slide 27", "category": "Core", "question": "Before discontinuing ventilation after more than 24 hours, what issues should the team address?", "options": {"A": "Only the number of ICU days", "B": "Only the original respiratory diagnosis", "C": "Reversible respiratory and nonrespiratory problems", "D": "Only the ventilator model"}, "answer": "C", "yellow_ref": "In patients requiring mechanical ventilation for more than 24 hours, reversing all possible ventilatory and nonventilatory issues should be an integral part of the ventilator discontinuance process. A formal assessment of discontinuation potential should be made if the patient meets the following criteria: Evidence of improvement of the underlying cause of respiratory failure Adequate oxygenation (eg, PaO2/FiO2 greater than 150 to 200 mm Hg) on l..."}, {"id": 42, "week": "L9", "topic": "Mechanical ventilation III", "slide": "Slide 30", "category": "Core", "question": "Which hemodynamic profile supports readiness for a weaning assessment?", "options": {"A": "Stable after resuscitation without vasopressors", "B": "New severe hypotension", "C": "Rapidly escalating vasopressor doses", "D": "Persistent shock despite fluids"}, "answer": "A", "yellow_ref": "Characteristics Description 1 Hemodynamics Stable, adequately resuscitated, no vasopressors 2 Oxygenation SaO2 >90% on FiO2 ≤40%, PEEP ≤5 3 Chest radiography Correctable factors addressed 4 Metabolic Normal pH, and electrolytes 5 Hematocrit > 25% 6 Core tempreture More than 36°C and less than 39°C 7 Comfort Adequate management of pain/anxiety/agitation 8 Neuromuscular No residual blockade 9 ABG Normal level or at baseline"}, {"id": 43, "week": "L9", "topic": "Mechanical ventilation III", "slide": "Slide 31", "category": "Core", "question": "Which mode follows reduction of the ventilator rate in the short-term weaning sequence shown?", "options": {"A": "Full mandatory volume control", "B": "High-frequency oscillation", "C": "Mandatory pressure control alone", "D": "Pressure support alone"}, "answer": "D", "yellow_ref": "Reduce the ventilator rate, then convert it to pressure-support ventilation (PSV) only. Wean PSV (gradually reduce pressure) as tolerated to 10 cm H2O or less. If the patient meets tolerance criteria for at least 2 hours on this level of support and meets extubation criteria→ the patient may be extubated. If the patient fails tolerance criteria: Increase PSV or add ventilator rate as needed to achieve “rest” settings (consistent respiratory rate ..."}, {"id": 44, "week": "L9", "topic": "Mechanical ventilation III", "slide": "Slide 33", "category": "Core", "question": "Which finding meets a listed criterion for stopping a weaning trial?", "options": {"A": "SaO2 of 96%", "B": "Sustained RR of 38/min", "C": "RR of 22/min", "D": "SaO2 of 94%"}, "answer": "B", "yellow_ref": "If the patient displays any of the following, the weaning trial should be stopped, and the patient returned to “rest” settings. Sustained respiratory rate greater than 35 breaths/min SaO2 < 90% Tidal volume ≤ 5 mL/kg Sustained minute ventilation > 200 mL/kg/min Evidence of respiratory or hemodynamic distress: Labored respiratory pattern Increased anxiety, diaphoresis, or both Sustained heart rate > 20% higher or lower than baseline Systolic blood..."}, {"id": 45, "week": "L9", "topic": "Mechanical ventilation III", "slide": "Slide 38", "category": "Core", "question": "Which cardiovascular condition is emphasized before a long-term weaning trial?", "options": {"A": "Progressive hypotension", "B": "Increasing vasopressor demand", "C": "Uncontrolled circulatory shock", "D": "Hemodynamic stability"}, "answer": "D", "yellow_ref": "Same as for short-term ventilation (see Box 25-18), with emphasis on hemodynamic stability, adequate analgesia/sedation (record scores on flow sheet), and normalizing volume status"}, {"id": 46, "week": "L9", "topic": "Mechanical ventilation III", "slide": "Slide 39", "category": "Core", "question": "How long is the initial observation period for early failure in the PSV trial described?", "options": {"A": "5 minutes", "B": "30 minutes", "C": "90 minutes", "D": "4 hours"}, "answer": "B", "yellow_ref": "Start Weaning on PSV Mode Switch to Pressure Support Ventilation (PSV). Adjust pressure to keep the respiratory rate < 35 breaths/min. 2. Initial Trial Monitoring Observe for 30 minutes for signs of early failure (based on clinical tolerance criteria). If tolerated, continue the trial for 2 hours, then return to rest settings (increase PSV or add ventilator breaths to maintain rate < 20 breaths/min.)"}, {"id": 47, "week": "L9", "topic": "Mechanical ventilation III", "slide": "Slide 42", "category": "Core", "question": "Which pair of changes represents progress during long-term PSV weaning?", "options": {"A": "Shorter trials and more pressure support", "B": "Longer trials and less pressure support", "C": "Longer trials and more pressure support", "D": "Shorter trials and unchanged support"}, "answer": "B", "yellow_ref": "The Goal is to: Gradually increase trial duration and decrease PSV: Lower PSV by 2–4 cm H₂O per trial. Increase time by 1–2 hours per trial. Adjust the pace based on individual patient tolerance, which may vary daily. Review and correct factors affecting readiness after each failed trial. Nighttime Ventilation Provide nocturnal rest at ventilator settings (rate < 20 breaths/min) for at least 6 hours nightly. Continue until the patient is ready to..."}, {"id": 48, "week": "L9", "topic": "Mechanical ventilation III", "slide": "Slide 43", "category": "Core", "question": "Which combination meets all three highlighted targets before transition to CPAP or a tracheostomy collar?", "options": {"A": "FiO2 40%, PSV 10, PEEP 5", "B": "FiO2 40%, PSV 15, PEEP 5", "C": "FiO2 40%, PSV 10, PEEP 10", "D": "FiO2 60%, PSV 10, PEEP 5"}, "answer": "A", "yellow_ref": "The ventilator settings should be gradually reduced until the settings are: FiO₂ (oxygen level) ≤ 40% Pressure support (PSV) ≤ 10 cm H₂O PEEP (airway pressure) ≤ 5 cm H₂O Once these settings are well tolerated → Switch to CPAP (5 cm H₂O) or tracheostomy collar. If the patient meets tolerance criteria over the first 5 minutes, the trial should be continued for 1 to 2 hours."}, {"id": 49, "week": "L9", "topic": "Mechanical ventilation III", "slide": "Slide 44", "category": "Core", "question": "An orally intubated patient maintains adequate gas exchange on minimal support and meets all extubation criteria. Which step follows?", "options": {"A": "Restart full pressure control", "B": "Increase mandatory ventilation", "C": "Increase sedation for another trial", "D": "Extubation"}, "answer": "D", "yellow_ref": "If clinical observation and ABG values show the patient is maintaining adequate ventilation and oxygenation on minimal support, consider the following options If the patient meets extubation criteria (see Box 25-18), proceed with extubation. If the patient is on a tracheostomy collar: Perform tracheostomy collar trial 2 to 3 per day. Gradually increase the patient’s time on the tracheostomy collar by 1 to 2 hours/ trial. Continue increasing the t..."}, {"id": 50, "week": "W11", "topic": "GI and hepatic care", "slide": "Slide 16", "category": "Core", "question": "What is the nutritional purpose of providing adequate calories in the hepatic care slide?", "options": {"A": "Prevent all protein absorption", "B": "Increase fasting periods", "C": "Promote muscle breakdown", "D": "Limit catabolism and preserve strength"}, "answer": "D", "yellow_ref": "Provide adequate calories (30–35 kcal/kg/day) to prevent catabolism and maintain strength. Protein intake: Moderate restriction (≈ 1 g/kg/day) during acute encephalopathy. Gradual increase as ammonia levels normalise. Sodium restriction (≈ 2 g/day) to control ascites and edema."}, {"id": 51, "week": "W11", "topic": "GI and hepatic care", "slide": "Slide 18", "category": "Core", "question": "Which hand finding is included in the neurologic assessment of a patient with liver disease?", "options": {"A": "Clubbing", "B": "Asterixis", "C": "Palmar redness", "D": "Nail discoloration"}, "answer": "B", "yellow_ref": "Evaluate neurologic status, level of consciousness, and presence of asterixis and Headache all signs of developing altered mental statuse in patient with liver failure Hematologic sign indicates hepatic failure is easy brusing and bleeding tendency"}, {"id": 52, "week": "W11", "topic": "GI and hepatic care", "slide": "Slide 19", "category": "Core", "question": "Which medication group is flagged for avoidance in the highlighted hepatic care plan?", "options": {"A": "Sedatives", "B": "Vitamin supplements", "C": "Prescribed electrolyte supplements", "D": "Prescribed antimicrobials"}, "answer": "A", "yellow_ref": "Interventions: Administer prescribed drugs safely and on schedule; avoid sedatives. Maintain accurate intake/output records; restrict fluids if ordered. Implement bleeding precautions (soft toothbrush, avoid IM injections). Provide skin care and repositioning to prevent breakdown from edema and pruritus. Educate patient and family about diet, medications, and need for follow-up care. Sedative and narcotics should be avoided in hepatic failure A p..."}, {"id": 53, "week": "W11", "topic": "GI and hepatic care", "slide": "Slide 26", "category": "Core", "question": "Cyanotic digits with ischemic tissue necrosis suggest which type of manifestation in the slide?", "options": {"A": "Thrombotic", "B": "Nutritional", "C": "Gastrointestinal", "D": "Endocrine"}, "answer": "A", "yellow_ref": "Thrombotic Cyanosis, ischemic tissue necrosis in digits or extremities (assess for impaired tissue perfusion)"}, {"id": 54, "week": "W11", "topic": "GI and hepatic care", "slide": "Slide 31", "category": "Core", "question": "Which approach helps limit injury in a patient at high risk of bleeding?", "options": {"A": "Use vigorous friction during skin care", "B": "Schedule routine intramuscular injections", "C": "Perform extra venipunctures routinely", "D": "Handle gently and limit invasive procedures"}, "answer": "D", "yellow_ref": "Interventions: · Handle the patient gently; avoid invasive procedures unless essential. · When patient begin bleeding from IV sits , Apply pressure to all puncture sites for at least 15-30 minutes. · Use soft toothbrushes and avoid rectal temperatures or suppositories. · Administer blood components as prescribed and monitor for transfusion reactions. · Maintain accurate intake/output and assess renal function. · Provide emotional support to the p..."}, {"id": 55, "week": "L11", "topic": "Renal care", "slide": "Slide 10", "category": "Core", "question": "Which time course best fits acute kidney injury?", "options": {"A": "Hours to days", "B": "More than three months by definition", "C": "Several years only", "D": "A gradual decline over decades"}, "answer": "A", "yellow_ref": "Acute Kidney Injury (AKI) AKI happens suddenly — the kidneys stop working properly over hours or days and may recover with treatment It is common in hospital and critical care settings. With early detection and the right treatment, many patients can recover kidney function. Chronic Kidney Disease (CKD) Kidney damage for more that 3 months without decreased GER"}, {"id": 56, "week": "L11", "topic": "Renal care", "slide": "Slide 13", "category": "Core", "question": "Why is early recognition of AKI emphasized?", "options": {"A": "It guarantees permanent dialysis", "B": "It eliminates the need for monitoring", "C": "It may prevent further kidney damage", "D": "It confirms irreversible renal failure"}, "answer": "C", "yellow_ref": "Early recognition of AKI is very important — it can stop kidney damage from getting worse and prevent serious complications. Key Early Warning Sign A drop in urine output is often the first sign that the kidneys are not working properly. Urine output less than 0.5 mL/kg/hour for more than 2 hours is a red flag. For a 70 kg adult, this equals less than 35 mL of urine per hour. If Not Treated Quickly, It Can Lead To: Cardiorespiratory problems (aff..."}, {"id": 57, "week": "L11", "topic": "Renal care", "slide": "Slide 19", "category": "Core", "question": "Which mechanism underlies prerenal AKI?", "options": {"A": "Direct tubular toxicity", "B": "Ureteral obstruction", "C": "Inflammation of glomeruli", "D": "Reduced renal perfusion"}, "answer": "D", "yellow_ref": "Pre-renal: The pathophysiology of prerenal AKI centers on the kidneys’ response to decreased perfusion (reduced blood flow). prolonged hypoperfusion can lead to ischemic injury and progression to intrarenal AKI (ATN). Precipitating events include hypovolemia and cardiovascular failure. Prerenal related to dehydration the physical assessment may find is poor skin integrity and reduced jugular venous distention"}, {"id": 58, "week": "L11", "topic": "Renal care", "slide": "Slide 39", "category": "Core", "question": "Which 24-hour urine volume meets the slide’s definition of oliguria?", "options": {"A": "350 mL", "B": "1,200 mL", "C": "800 mL", "D": "550 mL"}, "answer": "A", "yellow_ref": "In any oliguric state (urine output < 400 mL/day), fluid overload must be avoided. In sustained oliguria (e.g., during the oliguric phase of ATN): Fluid intake should be restricted to: Previous day’s urine output + 500 to 800 mL (to replace insensible losses such as perspiration and respiration). Patient with Acute kidney injury has oliguria (less than 400 ml/day the nurse SHOULD restrict intake to the previous days urin output +500-800 ml to pre..."}, {"id": 59, "week": "L11", "topic": "Renal care", "slide": "Slide 43", "category": "Core", "question": "Which access is identified for immediate hemodialysis in AKI?", "options": {"A": "Urinary catheter", "B": "Newly created immature AV fistula", "C": "Temporary central dialysis catheter", "D": "Peripheral IV cannula"}, "answer": "C", "yellow_ref": "Temporary central catheter is used in AKI requires immediate hemodialysis Arteriovenous (AV) Fistula Used for Chronic hemodialysis (preferred permanent access). Created by Surgically joining an artery and a vein, usually in the forearm or upper arm. Lowest complication rate among access types. Longest lifespan and best blood flow for dialysis. Requires weeks to months to mature before it can be used. May fail to mature or thrombose over time."}, {"id": 60, "week": "L11", "topic": "Renal care", "slide": "Slide 44", "category": "Core", "question": "Which assessment pair checks AV fistula patency?", "options": {"A": "Assess bowel sounds and abdominal girth", "B": "Inspect pupils and check skin turgor", "C": "Listen for a bruit and feel for a thrill", "D": "Listen for crackles and check reflexes"}, "answer": "C", "yellow_ref": "Assessing patency (listen for a bruit and feel for a thrill). If there is no thrill it means the fisula has thrombosed or blocked. Preventing infection at the access site. Avoiding blood pressure measurements, venipuncture, or IV lines in the access arm. Educating the patient on proper care and precautions."}, {"id": 61, "week": "L11", "topic": "Renal care", "slide": "Slide 51", "category": "Core", "question": "What level of attendance is specified for the dialysis nurse during the session?", "options": {"A": "At initiation only", "B": "At completion only", "C": "Continuous attendance", "D": "At the midpoint only"}, "answer": "C", "yellow_ref": "a. Continuous Monitoring: A dialysis nurse must remain in constant attendance throughout the dialysis session. Check Vital signs: Blood pressure and pulse are recorded at least every 30 minutes when the patient is stable. All machine pressures (arterial, venous, and transmembrane) and flow rates are checked and recorded regularly. b. Patient Assessment The patient’s tolerance to fluid and solute removal. Signs of complications such as hypotension..."}, {"id": 62, "week": "L11", "topic": "Renal care", "slide": "Slide 54", "category": "Core", "question": "Which patient is most likely to need continuous renal replacement therapy?", "options": {"A": "A healthy adult with normal kidney function", "B": "A patient needing only a urine sample", "C": "A stable patient tolerating routine dialysis", "D": "An unstable ICU patient unable to tolerate intermittent dialysis"}, "answer": "D", "yellow_ref": "It is primarily used for critically ill or hemodynamically unstable patients who cannot tolerate rapid fluid and solute removal during intermittent hemodialysis (IHD)."}, {"id": 63, "week": "L11", "topic": "Renal care", "slide": "Slide 56", "category": "Core", "question": "What can jeopardize continuous hemofiltration despite its relatively low blood flow requirements?", "options": {"A": "An unobstructed return lumen", "B": "A patent dialysis catheter", "C": "Poorly functioning vascular access", "D": "Adequate blood flow"}, "answer": "C", "yellow_ref": "In CVVH/D, poor blood flow rates are much lower than in intermittent hemodialysis, so catheters often provide adequate flow. However, poorly functioning access can jeopardize the entire procedure. Nursing Actions Pause treatment and manually flush each lumen with saline to assess patency. If flow cannot be reestablished: Notify the physician. Thrombolytics may be administered to restore patency, or the catheter may be replaced."}, {"id": 64, "week": "L11", "topic": "Renal care", "slide": "Slide 57", "category": "Core", "question": "Which laboratory measure is checked at initiation and prescribed intervals in the highlighted continuous therapy plan?", "options": {"A": "Thyroid hormone levels", "B": "Serum bilirubin", "C": "Clotting times", "D": "HbA1c"}, "answer": "C", "yellow_ref": "Nursing Interventions (Box 30-7) Check clotting times at initiation and at prescribed intervals. Administer thrombolytic agent as doctor order Flush the system with saline as needed to maintain patency and visualize the filter. Monitor ultrafiltration rate, venous and arterial pressures, and blood color in the circuit. If clotting occurs, return as much blood as possible to the patient before changing the system."}, {"id": 65, "week": "W14", "topic": "Shock", "slide": "Slide 5", "category": "Core", "question": "Which process is central to the shock states described in the lecture?", "options": {"A": "Inadequate cellular perfusion", "B": "Excess oxygen delivery to all cells", "C": "Reduced oxygen demand during stress", "D": "Increased tissue perfusion throughout"}, "answer": "A", "yellow_ref": "But under stress, oxygen requirements increase, and compensatory mechanisms are initiated to meet the increased oxygen demands and restore perfusion to cells. Clinical conditions that result in cellular hypoperfusion are often referred to as shock states. = Mean arterial pressure less than sixty (global tissue hypoperfusion suggesting shock) Shock states have different causes and clinical presentations, such as hypoperfusion, and activation of th..."}, {"id": 66, "week": "W14", "topic": "Shock", "slide": "Slide 7", "category": "Core", "question": "Which metabolic product accumulates during anaerobic metabolism in shock?", "options": {"A": "Bilirubin", "B": "Albumin", "C": "Creatinine", "D": "Lactate"}, "answer": "D", "yellow_ref": "→ Anaerobic metabolism lactate produced → metabolic acidosis (Lactate causing acidosis)"}, {"id": 67, "week": "W14", "topic": "Shock", "slide": "Slide 12", "category": "Core", "question": "Which MAP is below the 60 mmHg threshold highlighted in the shock lecture?", "options": {"A": "55 mmHg", "B": "75 mmHg", "C": "65 mmHg", "D": "85 mmHg"}, "answer": "A", "yellow_ref": "A patient with a mean arterial blood pressure (MAP) of less than 60 mm Hg or with evidence of global tissue hypoperfusion is considered to be in a shock state."}, {"id": 68, "week": "W14", "topic": "Shock", "slide": "Slide 16", "category": "Core", "question": "Which class is labeled mild hypovolemic shock in the lecture?", "options": {"A": "Class I", "B": "Class II", "C": "Class III", "D": "Class IV"}, "answer": "A", "yellow_ref": "1- Class I (mild shock) : Indicates a fluid volume loss up to 15% to 20% or an actual volume loss up to approximately 750 mL."}, {"id": 69, "week": "W14", "topic": "Shock", "slide": "Slide 21", "category": "Core", "question": "Which fluid category is listed for initial volume replacement in the highlighted hypovolemia section?", "options": {"A": "Hypertonic glucose solutions", "B": "Isotonic crystalloids", "C": "Hypotonic maintenance fluids", "D": "Free water"}, "answer": "B", "yellow_ref": "First-line therapy for volume resuscitation is typically crystalloid solution (isotonic solutions, such as lactated Ringer or 0.9% normal saline) Monitor serum lactate and urin out put when pt received fluid resuscitations , to ensure adequate tissue perfusion"}, {"id": 70, "week": "W14", "topic": "Shock", "slide": "Slide 22", "category": "Core", "question": "Which shock type is the focus of the highlighted nursing prevention responsibility?", "options": {"A": "Obstructive", "B": "Hypovolemic", "C": "Cardiogenic", "D": "Neurogenic"}, "answer": "B", "yellow_ref": "Prevention of hypovolemic shock is one of the primary responsibilities of the nurse in the critical care unit. Obtaining adequate IV access is essential ( 16-gauge or larger) frequent assessment of the patient's fluid balance. (Accurate monitoring of intake and output and daily weight) IV catheters are inserted into large veins or central veins to facilitate with the rapid infusion of fluids. administering volume replacement and vasopressor agent..."}, {"id": 71, "week": "W14", "topic": "Shock", "slide": "Slide 25", "category": "Core", "question": "Which primary defect leads to cardiogenic shock?", "options": {"A": "Loss of cardiac contractile function", "B": "Upper airway obstruction", "C": "Isolated fluid loss", "D": "Loss of vascular tone alone"}, "answer": "A", "yellow_ref": "Cardiogenic shock results from loss of contractile function of the heart. The cause of cardiogenic shock result from problems affecting the muscular function of the heart or the cardiac rhythm. The most common cause is acute MI . The damage to the myocardium may occur after one massive MI Other causes of cardiogenic shock include papillary muscle rupture, ventricular septal rupture, cardiomyopathy, acute myocarditis, cardiac valve disease, and dy..."}, {"id": 72, "week": "W14", "topic": "Shock", "slide": "Slide 26", "category": "Core", "question": "Which cardiac event is highlighted as a major risk for cardiogenic shock?", "options": {"A": "Brief exercise-related tachycardia", "B": "Large myocardial infarction", "C": "Isolated premature atrial beat", "D": "Physiologic sinus arrhythmia"}, "answer": "B", "yellow_ref": "Large myocardial infarction Risk Factors for Inpatient Development of Cardiogenic Shock"}, {"id": 73, "week": "W14", "topic": "Shock", "slide": "Slide 27", "category": "Core", "question": "What might recurrent chest pain indicate during cardiogenic shock after myocardial infarction?", "options": {"A": "Resolution of ischemia", "B": "Complete myocardial recovery", "C": "Restored contractility", "D": "Extension of the infarct"}, "answer": "D", "yellow_ref": "Physical Findings Assessment parameters are similar to those for congestive heart failure but more severe. patients with cardiogenic shock often experience recurrent chest pain, which may indicate extension of the infarcted tissue. Cool skin with narrow puls pressure Hemodynamic Findings Systolic blood pressure (SBP) less than 90 mm Hg MAP less than 70 mm Hg Cardiac index less than 2.2 L/min/m2"}, {"id": 74, "week": "W14", "topic": "Shock", "slide": "Slide 28", "category": "Core", "question": "Which assessment pattern matches the highlighted cardiogenic shock findings?", "options": {"A": "Cool moist skin and inspiratory crackles", "B": "Warm dry skin and clear lungs", "C": "Flushed skin and absent bowel sounds", "D": "Dry skin and isolated stridor"}, "answer": "A", "yellow_ref": "Cool, pale, moist skin Pulmonary Findings Inspiratory crackles, possible wheezing"}, {"id": 75, "week": "W15", "topic": "MODS", "slide": "Slide 4", "category": "Core", "question": "What is the minimum number of separate organ systems involved in the lecture definition of MODS?", "options": {"A": "Four", "B": "One", "C": "Three", "D": "Two"}, "answer": "D", "yellow_ref": "MODS results from progressive physiologic failure of two or more separate organ systems in an acutely ill patient such that homeostasis cannot be maintained without intervention."}, {"id": 76, "week": "W15", "topic": "MODS", "slide": "Slide 5", "category": "Core", "question": "Why are trauma patients at increased risk of MODS after hemorrhage?", "options": {"A": "Increased organ reserve", "B": "Persistently increased tissue oxygenation", "C": "Ischemia followed by reperfusion", "D": "Reduced physiologic stress"}, "answer": "C", "yellow_ref": "Trauma patients because they often experience ischemia- reperfusion events resulting from hemorrhage Blunt trauma Various ischemia reperfusion events 65 years old or older because of decreased organ reserve and comorbidities."}, {"id": 77, "week": "W15", "topic": "MODS", "slide": "Slide 18", "category": "Core", "question": "A patient with MODS has refractory hypoxemia despite high-flow oxygen. What should the nurse prepare for according to the slide?", "options": {"A": "An oral feeding trial", "B": "Withdrawal of oxygen", "C": "Mechanical ventilation", "D": "Routine discharge"}, "answer": "C", "yellow_ref": "When pt sudeenly develops refractory hypoxemia despite receiving high flow oxygen , prepare for mechanical ventilation"}, {"id": 78, "week": "W15", "topic": "MODS", "slide": "Slide 19", "category": "Core", "question": "Which laboratory value can reveal hypoperfusion even without hypotension?", "options": {"A": "Total cholesterol", "B": "Serum calcium", "C": "Serum albumin", "D": "Serum lactate"}, "answer": "D", "yellow_ref": "• Administer intravascular fluids and vasopressors per protocol when pt develops sever lactic acidosis and decresd organ perfusion (support perfusion with fluids and vasoactive drugs) Lactate level may confirm hypoperfusion in patients who are not hypotensive. Monitor serum lactate level on admission and then at least once daily • Assess vital signs, including adequacy of urine output hourly • Document reassessment of volume status and tissue per..."}, {"id": 79, "week": "W15", "topic": "MODS", "slide": "Slide 22", "category": "Core", "question": "A patient with MODS develops fever and leukocytosis. Which diagnostic step helps guide antibiotic selection?", "options": {"A": "Check visual acuity", "B": "Obtain appropriate cultures", "C": "Assess joint mobility", "D": "Measure abdominal girth"}, "answer": "B", "yellow_ref": "When pt develop fever and increase white blood cells: Obtain culture and start antibiotics based on culture results When pt suddenly develops tachycardia, hypothermia 35C, and rapid respiration , treat hypothermia and notify the physician."}, {"id": 80, "week": "W15", "topic": "MODS", "slide": "Slide 23", "category": "Core", "question": "Which complication should be assessed first in the slide’s patient with MODS, jaundice and confusion?", "options": {"A": "Isolated gallstones", "B": "Uncomplicated gastritis", "C": "Peripheral neuropathy", "D": "Hepatic encephalopathy"}, "answer": "D", "yellow_ref": "Pt with MOD presents with jaundice and confusion the nurs should first assess hepatic encephalopathy"}, {"id": 81, "week": "W6", "topic": "Respiratory failure", "slide": "Slide 17", "category": "Additional", "question": "Which term names the oxygen abnormality covered in the highlighted symptoms heading?", "options": {"A": "Hypocapnia", "B": "Hypoxemia", "C": "Hypercapnia", "D": "Hyperoxia"}, "answer": "B", "yellow_ref": "a. Symptoms of hypoxemia include:"}, {"id": 82, "week": "W6", "topic": "Respiratory failure", "slide": "Slide 52", "category": "Additional", "question": "Which complication is the prevention target abbreviated as VAP?", "options": {"A": "Venous air embolism", "B": "Ventilation-related apnea", "C": "Ventilator-associated pneumothorax", "D": "Ventilator-associated pneumonia"}, "answer": "D", "yellow_ref": "Prevention or reduction in the incidence of VAP"}, {"id": 83, "week": "W6", "topic": "Respiratory failure", "slide": "Slide 53", "category": "Additional", "question": "Which syndrome is named in the highlighted reading reference on pages 1060–1081?", "options": {"A": "Abdominal compartment syndrome", "B": "Acute respiratory distress syndrome", "C": "Multiple organ dysfunction syndrome", "D": "Acute coronary syndrome"}, "answer": "B", "yellow_ref": "Acute Respiratory Distress Syndrome Page: 1060-1081."}, {"id": 84, "week": "W7", "topic": "ICP and coma", "slide": "Slide 26", "category": "Additional", "question": "Which change is identified as a secondary injury after head trauma?", "options": {"A": "Cerebral edema", "B": "Initial skull fracture", "C": "Scalp laceration at impact", "D": "Immediate penetrating injury"}, "answer": "A", "yellow_ref": "Secondary injury . Cerebral edema develops"}, {"id": 85, "week": "W7", "topic": "ICP and coma", "slide": "Slide 33", "category": "Additional", "question": "For a 60-year-old with head injury, what minimum systolic BP is listed in the lecture?", "options": {"A": "80 mmHg", "B": "100 mmHg", "C": "90 mmHg", "D": "70 mmHg"}, "answer": "B", "yellow_ref": "patients 50–69 years SBP ≥ 100 mmHg. Vasoconstricting drugs can cause peripheral ischaemia and good nursing practice includes monitoring for signs of reduced peripheral perfusion."}, {"id": 86, "week": "L8", "topic": "Mechanical ventilation II", "slide": "Slide 20", "category": "Additional", "question": "What is preset for each mandatory breath in volume-controlled ventilation?", "options": {"A": "Tidal volume", "B": "Actual peak pressure", "C": "Lung compliance", "D": "Actual plateau pressure"}, "answer": "A", "yellow_ref": "A designated volume of air (tidal volume) is delivered with each breath. It is commonly used in critical care settings. With this ventilation mode, a respiratory rate, inspiratory time, and tidal volume are selected for the mechanical breaths. The amount of pressure required to deliver the set volume depends on: Lung compliance Patient-ventilator resistance factors. Peak inspiratory pressure (PIP) must be monitored in volume modes because it vari..."}, {"id": 87, "week": "L8", "topic": "Mechanical ventilation II", "slide": "Slide 26", "category": "Additional", "question": "What initiates a supported breath during spontaneous PSV?", "options": {"A": "A fall in oxygen saturation", "B": "A fixed mandatory timer alone", "C": "A rise in arterial CO2 alone", "D": "The patient’s inspiratory effort"}, "answer": "D", "yellow_ref": "During PSV, spontaneous breathing receives support from a high gas flow that reaches the selected pressure level early in inspiration. The ventilator then sustains this pressure throughout the inspiratory phase. The patient controls their own breathing rate, flow, and tidal volume, while pressure is predetermined by the clinician. PSV used to Enhancing patient comfort and Reducing breathing effort during weaning Close monitoring of inspired Tidal..."}, {"id": 88, "week": "L8", "topic": "Mechanical ventilation II", "slide": "Slide 30", "category": "Additional", "question": "Which noninvasive mode delivers distinct inspiratory and expiratory pressure levels?", "options": {"A": "Standard nasal cannula", "B": "Simple oxygen mask", "C": "BiPAP", "D": "CPAP"}, "answer": "C", "yellow_ref": "Definition: Noninvasive ventilation that delivers two levels of positive airway pressure through a nasal or face mask: IPAP: Higher pressure during inspiration to improve ventilation and CO₂ removal. EPAP: Lower pressure during expiration to keep alveoli open and improve oxygenation. Indications: COPD exacerbation with hypercapnic respiratory failure, selected sleep apnea and hypoventilation conditions, and post-extubation support. Benefits: Redu..."}, {"id": 89, "week": "L9", "topic": "Mechanical ventilation III", "slide": "Slide 17", "category": "Additional", "question": "Which charted comparison directly evaluates the goal of fluid balance?", "options": {"A": "Systolic versus diastolic pressure", "B": "Total intake versus total output", "C": "Pulse rate versus respiratory rate", "D": "Inspired versus expired oxygen"}, "answer": "B", "yellow_ref": "Balanced intake and output (I & O). Check hydration through examination, lung sounds, and the amount and thickness of lung secretions. Evaluate fluid balance using weight, I & O, urine specific gravity, or serum osmolality."}, {"id": 90, "week": "L9", "topic": "Mechanical ventilation III", "slide": "Slide 23", "category": "Additional", "question": "Which finding best demonstrates patient participation in daily care?", "options": {"A": "All self-care is postponed until discharge", "B": "The family decides without consulting the patient", "C": "The patient chooses which self-care activity to do first", "D": "The nurse makes every choice alone"}, "answer": "C", "yellow_ref": "Patient participates in self- care and decision making related to own activities of daily living (ADLs) (eg, turning, bathing). Encourage patient to move in bed and attempt to meet own basic comfort/hygiene needs independently. Establish a daily schedule for bathing, time out of bed, treatments, and so forth, with patient input."}, {"id": 91, "week": "L9", "topic": "Mechanical ventilation III", "slide": "Slide 29", "category": "Additional", "question": "Which situation is an elective reason for intubation?", "options": {"A": "Acute traumatic airway loss", "B": "Respiratory arrest", "C": "Sudden airway obstruction", "D": "A planned surgical procedure"}, "answer": "D", "yellow_ref": "Patients may be intubated for: Elective reasons → Surgical/other procedures Urgent reasons: Traumatic brain injury Pulmonary distress Protection of airway swelling (results of acute inhalation injury) Significant change in mental status (cerebrovascular accidents/head trauma) Once the procedure is completed and the patient is stable, the goal should be extubation as soon as the patient is able to protect the airway. The weaning process in this se..."}, {"id": 92, "week": "L9", "topic": "Mechanical ventilation III", "slide": "Slide 36", "category": "Additional", "question": "What time frame does the lecture describe as common for long-term weaning?", "options": {"A": "A single morning", "B": "A few seconds", "C": "One hour", "D": "Several weeks"}, "answer": "D", "yellow_ref": "The process of long-term weaning often takes weeks. During long-term weaning, the patient may fail a weaning trial and should then be rested on the ventilator up to 24 hours before another trial is attempted. The rest period allows for the recovery of the respiratory muscles. Patients who remain on a ventilator for more than 72 hours or fail a short-term weaning trial usually require a period of “exercising” respiratory muscles to regain the stre..."}, {"id": 93, "week": "L9", "topic": "Mechanical ventilation III", "slide": "Slide 37", "category": "Additional", "question": "How many daily trials are targeted in the highlighted long-term weaning goals?", "options": {"A": "2–3", "B": "5–6", "C": "10–12", "D": "8–9"}, "answer": "A", "yellow_ref": "Goals for the Long-term ventilation process are: To have the patient tolerate 2 to 3 daily weaning trials with reduction in ventilatory support without exhausting the patient To rest the patient between weaning trials and overnight on ventilator settings that provide diaphragmatic rest, with minimal or no work of breathing for the patient."}, {"id": 94, "week": "L9", "topic": "Mechanical ventilation III", "slide": "Slide 40", "category": "Additional", "question": "In the highlighted repeated-trial schedule, how long is the rest period before the next trial?", "options": {"A": "6 hours", "B": "30 minutes", "C": "2 hours", "D": "15 minutes"}, "answer": "C", "yellow_ref": "3. Repeat Trials with Rest Periods After 2 hours of rest, repeat the trial for 2–4 hours at the same PSV level. If the patient fails the trial, stop and return to rest settings. The next trial should use a higher support level than the one that failed. 4. Documentation Record each weaning attempt in the bedside flow sheet, including: Settings used Duration of the trial"}, {"id": 95, "week": "W11", "topic": "GI and hepatic care", "slide": "Slide 17", "category": "Additional", "question": "Which meal pattern is highlighted to improve tolerance in hepatic illness?", "options": {"A": "Infrequent meals with coarse textures", "B": "One large high-fat meal", "C": "Two large fried meals", "D": "Small, frequent, soft meals low in fat"}, "answer": "D", "yellow_ref": "Small, frequent meals with soft texture and minimal fat help tolerance. Supplement with vitamins A, D, E, K and B-complex due to malabsorption and impaired storage. Encourage adequate fluid intake unless restricted for hyponatremia or ascites. Use lowest effective dose when giving medication to patient with hepatic failure When A patient with hepatic failure becomed disoriented and confused , administer lactulose Avoid alcohol completely and limi..."}, {"id": 96, "week": "W11", "topic": "GI and hepatic care", "slide": "Slide 25", "category": "Additional", "question": "Which complication is singled out in the highlighted heading on this slide?", "options": {"A": "Ascites", "B": "Jaundice", "C": "Bleeding", "D": "Hypoglycemia"}, "answer": "C", "yellow_ref": "Bleeding"}, {"id": 97, "week": "L11", "topic": "Renal care", "slide": "Slide 40", "category": "Additional", "question": "Which loop diuretic is the focus of the highlighted administration guidelines?", "options": {"A": "Furosemide", "B": "Hydrochlorothiazide", "C": "Spironolactone", "D": "Mannitol"}, "answer": "A", "yellow_ref": "Furosemide Administration Guidelines Typically given every 6 hours. Initial dose: 20–100 mg IV, depending on whether the patient has previously used furosemide. If response is inadequate within 1 hour: Double the dose and reassess. This may be repeated until adequate urine output is achieved."}, {"id": 98, "week": "L11", "topic": "Renal care", "slide": "Slide 47", "category": "Additional", "question": "When can a temporary dialysis catheter generally be removed as described in the lecture?", "options": {"A": "When dialysis is no longer needed", "B": "After every dialysis session", "C": "When the first BP reading is normal", "D": "As soon as dialysis starts"}, "answer": "A", "yellow_ref": "5. Catheter Removal Temporary catheters: When dialysis is no longer needed or permanent access is established, the catheter is removed. Pressure is applied to the puncture site post-removal to prevent bleeding. Monitor the site for several hours for recurrent bleeding, since dialysis catheters are larger in diameter."}, {"id": 99, "week": "W14", "topic": "Shock", "slide": "Slide 11", "category": "Additional", "question": "What is the primary goal of restoring perfusion in shock?", "options": {"A": "Eliminate all oxygen consumption", "B": "Increase anaerobic metabolism", "C": "Meet cellular oxygen needs", "D": "Reduce blood flow to organs"}, "answer": "C", "yellow_ref": "to reestablish perfusion to provide adequate oxygen to meet the needs to the cells Early recognition of signs of shock and ongoing assessments guide therapeutic interventions."}, {"id": 100, "week": "W14", "topic": "Shock", "slide": "Slide 18", "category": "Additional", "question": "Which class is labeled moderate shock in the highlighted classification?", "options": {"A": "Class II", "B": "Class III", "C": "Class I", "D": "Class IV"}, "answer": "B", "yellow_ref": "3- Class III (moderate shock) : Increased diastolic blood pressure (major compensatory response) During this phase, serum lactate levels increase, and ABG values reveal metabolic acidosis."}];
+const STORE_KEY = 'ccn_100_state_v1';
+
+let state = JSON.parse(localStorage.getItem(STORE_KEY) || '{}');
+if (!state.answers) state = { answers: {}, flags: {}, srs: {}, streak: 0, bestStreak: 0, theme: 'midnight', font: 'sans', fontSize: 16, sound: true };
+
+let viewList = [...ALL_QUESTIONS];
+let curIdx = 0;
+let secondsElapsed = 0;
+let timerInterval = null;
+let audioCtx = null;
+
+// --- Audio Engine (Web Audio API) ---
+function playTone(type) {
+  if (!state.sound) return;
+  try {
+    if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+    const now = audioCtx.currentTime;
+    const osc = audioCtx.createOscillator();
+    const gain = audioCtx.createGain();
+    osc.connect(gain); gain.connect(audioCtx.destination);
+    if (type === 'correct') {
+      osc.type = 'sine';
+      osc.frequency.setValueAtTime(523.25, now);
+      osc.frequency.exponentialRampToValueAtTime(783.99, now + 0.14);
+      gain.gain.setValueAtTime(0.12, now);
+      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.28);
+      osc.start(now); osc.stop(now + 0.3);
+    } else if (type === 'wrong') {
+      osc.type = 'sawtooth';
+      osc.frequency.setValueAtTime(220, now);
+      osc.frequency.linearRampToValueAtTime(155, now + 0.22);
+      gain.gain.setValueAtTime(0.08, now);
+      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.26);
+      osc.start(now); osc.stop(now + 0.28);
+    } else {
+      osc.type = 'triangle';
+      osc.frequency.setValueAtTime(660, now);
+      gain.gain.setValueAtTime(0.04, now);
+      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.06);
+      osc.start(now); osc.stop(now + 0.07);
+    }
+  } catch (e) {}
+}
+
+// --- Text-to-Speech ---
+function speakCurrent() {
+  if (!('speechSynthesis' in window)) return;
+  window.speechSynthesis.cancel();
+  const q = viewList[curIdx];
+  if (!q) return;
+  const txt = `Question ${q.id}. ${q.question}. A: ${q.options.A}. B: ${q.options.B}. C: ${q.options.C}. D: ${q.options.D}.`;
+  const u = new SpeechSynthesisUtterance(txt);
+  u.lang = 'en-US'; u.rate = 0.98;
+  window.speechSynthesis.speak(u);
+}
+
+// --- Confetti Visual Feedback ---
+const confCanvas = document.getElementById('confetti-canvas');
+const confCtx = confCanvas.getContext('2d');
+let particles = [];
+function burstConfetti() {
+  confCanvas.width = window.innerWidth;
+  confCanvas.height = window.innerHeight;
+  const colors = ['#10b981','#38bdf8','#facc15','#f43f5e','#a78bfa'];
+  for (let i = 0; i < 45; i++) {
+    particles.push({
+      x: window.innerWidth / 2, y: window.innerHeight * 0.35,
+      vx: (Math.random() - 0.5) * 12, vy: (Math.random() - 1) * 10 - 2,
+      size: Math.random() * 6 + 4, color: colors[i % colors.length], life: 60
+    });
+  }
+  if (particles.length <= 45) requestAnimationFrame(tickConfetti);
+}
+function tickConfetti() {
+  confCtx.clearRect(0, 0, confCanvas.width, confCanvas.height);
+  particles = particles.filter(p => p.life > 0);
+  for (const p of particles) {
+    p.x += p.vx; p.y += p.vy; p.vy += 0.32; p.life--;
+    confCtx.fillStyle = p.color;
+    confCtx.globalAlpha = Math.max(0, p.life / 60);
+    confCtx.fillRect(p.x, p.y, p.size, p.size);
+  }
+  confCtx.globalAlpha = 1;
+  if (particles.length) requestAnimationFrame(tickConfetti);
+}
+
+// --- Persistence & Stats ---
+function saveState() { localStorage.setItem(STORE_KEY, JSON.stringify(state)); }
+function isDue(id) {
+  const rec = state.srs[id];
+  if (!rec) return false;
+  return Date.now() >= rec.next;
+}
+function rateSRS(id, quality) {
+  // SM-2 simplified: quality 1=Again, 2=Hard, 3=Good, 4=Easy
+  const now = Date.now();
+  const day = 86400000;
+  let rec = state.srs[id] || { interval: 1, ease: 2.5 };
+  if (quality === 1) rec = { interval: 0.01, ease: Math.max(1.3, rec.ease - 0.2), next: now + 600000 };
+  else if (quality === 2) { rec.interval = Math.max(1, rec.interval * 1.2); rec.next = now + rec.interval * day; }
+  else if (quality === 3) { rec.interval = Math.max(2, rec.interval * rec.ease); rec.next = now + rec.interval * day; }
+  else { rec.interval = Math.max(4, rec.interval * rec.ease * 1.3); rec.ease += 0.15; rec.next = now + rec.interval * day; }
+  state.srs[id] = rec;
+  saveState();
+  updateStats();
+  render();
+}
+
+function updateStats() {
+  const ansKeys = Object.keys(state.answers);
+  let correct = 0;
+  ansKeys.forEach(id => {
+    const q = ALL_QUESTIONS.find(x => x.id === Number(id));
+    if (q && state.answers[id] === q.answer) correct++;
+  });
+  const totalAns = ansKeys.length;
+  const pct = totalAns ? Math.round((correct / totalAns) * 100) : 0;
+  const dueCount = ALL_QUESTIONS.filter(q => isDue(q.id)).length;
+  const flagCount = Object.keys(state.flags).filter(k => state.flags[k]).length;
+
+  document.getElementById('stScore').textContent = `${correct} / ${totalAns}`;
+  document.getElementById('stAcc').textContent = `${pct}%`;
+  document.getElementById('stStreak').textContent = `${state.streak} 🔥`;
+  document.getElementById('stDue').textContent = `${dueCount}`;
+  document.getElementById('stFlag').textContent = `${flagCount} 🚩`;
+  document.getElementById('progressFill').style.width = `${(totalAns / ALL_QUESTIONS.length) * 100}%`;
+}
+
+// --- Topic Dropdown Setup ---
+function initTopics() {
+  const sel = document.getElementById('topicSel');
+  const counts = {};
+  ALL_QUESTIONS.forEach(q => {
+    const key = `${q.week} — ${q.topic}`;
+    counts[key] = (counts[key] || 0) + 1;
+  });
+  Object.entries(counts).forEach(([k, v]) => {
+    const opt = document.createElement('option');
+    opt.value = k; opt.textContent = `${k} (${v})`;
+    sel.appendChild(opt);
+  });
+}
+
+function applyFilters() {
+  const t = document.getElementById('topicSel').value;
+  const f = document.getElementById('filterSel').value;
+  viewList = ALL_QUESTIONS.filter(q => {
+    if (t !== 'ALL' && `${q.week} — ${q.topic}` !== t) return false;
+    if (f === 'CORE' && q.category !== 'Core') return false;
+    if (f === 'ADD' && q.category !== 'Additional') return false;
+    if (f === 'UNANSWERED' && state.answers[q.id]) return false;
+    if (f === 'WRONG' && (!state.answers[q.id] || state.answers[q.id] === q.answer)) return false;
+    if (f === 'FLAGGED' && !state.flags[q.id]) return false;
+    if (f === 'DUE' && !isDue(q.id)) return false;
+    return true;
+  });
+  curIdx = 0;
+  renderNavGrid();
+  render();
+}
+
+function renderNavGrid() {
+  const ng = document.getElementById('navGrid');
+  ng.innerHTML = '';
+  viewList.forEach((q, i) => {
+    const btn = document.createElement('button');
+    btn.className = 'nav-dot';
+    btn.textContent = q.id;
+    const ua = state.answers[q.id];
+    if (ua) btn.classList.add(ua === q.answer ? 'ok' : 'bad');
+    if (state.flags[q.id]) btn.classList.add('flagged');
+    if (i === curIdx && document.getElementById('viewSel').value === 'single') btn.classList.add('current');
+    btn.onclick = () => {
+      curIdx = i;
+      document.getElementById('viewSel').value = 'single';
+      render(); renderNavGrid();
+    };
+    ng.appendChild(btn);
+  });
+}
+
+function selectAnswer(q, letter) {
+  const mode = document.getElementById('modeSel').value;
+  const already = state.answers[q.id];
+  state.answers[q.id] = letter;
+  if (!already) {
+    if (letter === q.answer) {
+      state.streak = (state.streak || 0) + 1;
+      if (state.streak > (state.bestStreak || 0)) state.bestStreak = state.streak;
+      if (mode === 'practice') {
+        playTone('correct');
+        if (state.streak % 5 === 0) burstConfetti();
+      }
+      state.srs[q.id] = { interval: 2, ease: 2.5, next: Date.now() + 2 * 86400000 };
+    } else {
+      state.streak = 0;
+      if (mode === 'practice') playTone('wrong');
+      state.srs[q.id] = { interval: 0.01, ease: 2.3, next: Date.now() + 300000 };
+    }
+  } else {
+    playTone('click');
+  }
+  saveState(); updateStats(); renderNavGrid(); render();
+}
+
+function toggleFlag(id) {
+  state.flags[id] = !state.flags[id];
+  saveState(); updateStats(); renderNavGrid(); render();
+}
+
+function buildCardHTML(q, idxInList, showNavBtns) {
+  const mode = document.getElementById('modeSel').value;
+  const ua = state.answers[q.id];
+  const reveal = (mode === 'practice' && ua);
+  const isOk = ua === q.answer;
+  let cardCls = 'q-card';
+  if (reveal) cardCls += isOk ? ' correct-state' : ' wrong-state';
+
+  const optsHtml = ['A','B','C','D'].map(L => {
+    let cls = 'opt-btn';
+    if (reveal) {
+      if (L === q.answer) cls += ' correct';
+      else if (L === ua && ua !== q.answer) cls += ' wrong';
+    } else if (ua === L) {
+      cls += ' selected';
+    }
+    return `<button class="${cls}" data-qid="${q.id}" data-opt="${L}">
+      <span class="opt-letter">${L}</span>
+      <span>${q.options[L]}</span>
+    </button>`;
+  }).join('');
+
+  const fbCls = reveal ? (isOk ? 'feedback-box show ok' : 'feedback-box show bad') : 'feedback-box';
+  const refText = q.yellow_ref ? `<div class="yellow-ref"><strong>💛 Lecture Highlight (${q.week} / ${q.slide}):</strong> ${q.yellow_ref}</div>` : '';
+
+  return `<article class="${cardCls}">
+    <div class="q-meta">
+      <div class="badges">
+        <span class="badge">#${String(q.id).padStart(2,'0')}</span>
+        <span class="badge ${q.category === 'Core' ? 'core' : 'add'}">${q.category}</span>
+        <span class="badge">${q.week} · ${q.topic}</span>
+        <span class="badge">${q.slide}</span>
+        ${isDue(q.id) ? '<span class="badge due">Due</span>' : ''}
+      </div>
+      <div style="display:flex;gap:6px;">
+        <button class="btn" data-flag="${q.id}">${state.flags[q.id] ? '🚩 Flagged' : '🏳️ Flag'}</button>
+      </div>
+    </div>
+    <h2 class="q-title">${q.question}</h2>
+    <div class="options">${optsHtml}</div>
+    <div class="${fbCls}">
+      <div><strong>${isOk ? '✅ Correct!' : `❌ Incorrect — Correct Answer: ${q.answer}`}</strong></div>
+      ${refText}
+      <div class="srs-row">
+        <span style="color:var(--text-muted)">Smart Review:</span>
+        <button class="btn" onclick="rateSRS(${q.id},1)">Again</button>
+        <button class="btn" onclick="rateSRS(${q.id},2)">Hard</button>
+        <button class="btn" onclick="rateSRS(${q.id},3)">Good</button>
+        <button class="btn" onclick="rateSRS(${q.id},4)">Easy</button>
+      </div>
+    </div>
+    ${showNavBtns ? `
+    <div class="q-footer">
+      <button class="btn" id="prevBtn" ${curIdx===0?'disabled':''}>← Previous</button>
+      <span style="font-size:0.84rem;color:var(--text-muted);">${idxInList+1} / ${viewList.length}</span>
+      <button class="btn primary" id="nextBtn" ${curIdx>=viewList.length-1?'disabled':''}>Next →</button>
+    </div>` : ''}
+  </article>`;
+}
+
+function render() {
+  const stage = document.getElementById('stage');
+  const view = document.getElementById('viewSel').value;
+  if (!viewList.length) {
+    stage.innerHTML = `<div class="q-card" style="text-align:center;padding:40px;">No questions match the current filter.</div>`;
+    return;
+  }
+
+  if (view === 'single') {
+    stage.className = '';
+    stage.innerHTML = buildCardHTML(viewList[curIdx], curIdx, true);
+    const prev = document.getElementById('prevBtn');
+    const next = document.getElementById('nextBtn');
+    if (prev) prev.onclick = () => { if (curIdx > 0) { curIdx--; render(); renderNavGrid(); } };
+    if (next) next.onclick = () => { if (curIdx < viewList.length - 1) { curIdx++; render(); renderNavGrid(); } };
+  } else if (view === 'list' || view === 'grid') {
+    stage.className = view === 'grid' ? 'grid-view' : '';
+    stage.innerHTML = viewList.map((q, i) => buildCardHTML(q, i, false)).join('');
+  } else if (view === 'flashcard') {
+    stage.className = '';
+    const q = viewList[curIdx];
+    stage.innerHTML = `
+      <div class="flashcard-wrap">
+        <div class="flashcard" id="fcEl" onclick="this.classList.toggle('flipped'); playTone('click');">
+          <div class="fc-face">
+            <div class="badges" style="margin-bottom:14px;">
+              <span class="badge">#${q.id}</span>
+              <span class="badge">${q.week} · ${q.topic}</span>
+              <span class="badge">${q.slide}</span>
+            </div>
+            <h2 class="q-title" style="margin-bottom:12px;">${q.question}</h2>
+            <p style="font-size:0.84rem;color:var(--text-muted);">Tap card to flip & reveal answer</p>
+          </div>
+          <div class="fc-face fc-back">
+            <div class="badge core" style="margin-bottom:10px;">Answer: ${q.answer}</div>
+            <h2 class="q-title" style="color:var(--success);">${q.options[q.answer]}</h2>
+            <p style="font-size:0.85rem;color:var(--text-muted);max-height:110px;overflow-y:auto;">${q.yellow_ref || ''}</p>
+          </div>
+        </div>
+        <div class="q-footer" style="margin-top:16px;">
+          <button class="btn" id="fcPrev" ${curIdx===0?'disabled':''}>← Previous</button>
+          <span style="font-size:0.88rem;color:var(--text-muted);">${curIdx+1} / ${viewList.length}</span>
+          <button class="btn primary" id="fcNext" ${curIdx>=viewList.length-1?'disabled':''}>Next →</button>
+        </div>
+      </div>`;
+    document.getElementById('fcPrev').onclick = () => { if (curIdx > 0) { curIdx--; render(); } };
+    document.getElementById('fcNext').onclick = () => { if (curIdx < viewList.length - 1) { curIdx++; render(); } };
+  }
+
+  // Bind option & flag buttons
+  stage.querySelectorAll('.opt-btn').forEach(btn => {
+    btn.onclick = () => {
+      const q = ALL_QUESTIONS.find(x => x.id === Number(btn.dataset.qid));
+      selectAnswer(q, btn.dataset.opt);
+    };
+  });
+  stage.querySelectorAll('[data-flag]').forEach(btn => {
+    btn.onclick = (e) => { e.stopPropagation(); toggleFlag(Number(btn.dataset.flag)); };
+  });
+}
+
+// --- Analytics Modal ---
+function openAnalytics() {
+  const map = {};
+  ALL_QUESTIONS.forEach(q => {
+    const k = `${q.week}: ${q.topic}`;
+    if (!map[k]) map[k] = { total: 0, answered: 0, correct: 0 };
+    map[k].total++;
+    const ua = state.answers[q.id];
+    if (ua) { map[k].answered++; if (ua === q.answer) map[k].correct++; }
+  });
+  const chart = document.getElementById('topicChart');
+  chart.innerHTML = Object.entries(map).map(([k, v]) => {
+    const pct = v.answered ? Math.round((v.correct / v.answered) * 100) : 0;
+    return `<div class="bar-row">
+      <span title="${k}">${k}</span>
+      <div class="bar-track"><div class="bar-fill" style="width:${pct}%"></div></div>
+      <strong>${v.correct}/${v.total} (${pct}%)</strong>
+    </div>`;
+  }).join('');
+  document.getElementById('analyticsSummary').textContent =
+    `Answered: ${Object.keys(state.answers).length}/100 | Best Streak: ${state.bestStreak || 0} 🔥 | Elapsed Time: ${formatTime(secondsElapsed)}`;
+  document.getElementById('statsModal').classList.add('open');
+}
+function closeModal(id) { document.getElementById(id).classList.remove('open'); }
+
+// --- Timer ---
+function formatTime(s) {
+  const m = String(Math.floor(s / 60)).padStart(2, '0');
+  const sec = String(s % 60).padStart(2, '0');
+  return `${m}:${sec}`;
+}
+timerInterval = setInterval(() => {
+  secondsElapsed++;
+  document.getElementById('stTimer').textContent = formatTime(secondsElapsed);
+}, 1000);
+
+// --- Laser Pointer & High-Precision Drawing Canvas ---
+const dCanvas = document.getElementById('draw-canvas');
+const dCtx = dCanvas.getContext('2d');
+const laserDot = document.getElementById('laser-dot');
+let tool = 'cursor';
+let penColor = '#ff1744';
+let isDrawing = false;
+let strokes = [];
+let currentStroke = null;
+
+function resizeDrawCanvas() {
+  const dpr = window.devicePixelRatio || 1;
+  dCanvas.width = window.innerWidth * dpr;
+  dCanvas.height = window.innerHeight * dpr;
+  dCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  redrawStrokes();
+}
+window.addEventListener('resize', resizeDrawCanvas);
+resizeDrawCanvas();
+
+function redrawStrokes() {
+  dCtx.clearRect(0, 0, window.innerWidth, window.innerHeight);
+  for (const s of strokes) {
+    if (s.pts.length < 2) continue;
+    dCtx.save();
+    dCtx.lineCap = 'round';
+    dCtx.lineJoin = 'round';
+    dCtx.globalCompositeOperation = s.mode === 'erase' ? 'destination-out' : 'source-over';
+    dCtx.strokeStyle = s.color;
+    dCtx.globalAlpha = s.mode === 'hl' ? 0.35 : 1;
+    dCtx.lineWidth = s.mode === 'hl' ? 18 : (s.mode === 'erase' ? 24 : 3.2);
+    dCtx.beginPath();
+    dCtx.moveTo(s.pts[0].x, s.pts[0].y);
+    for (let i = 1; i < s.pts.length; i++) dCtx.lineTo(s.pts[i].x, s.pts[i].y);
+    dCtx.stroke();
+    dCtx.restore();
+  }
+}
+
+function setTool(t) {
+  tool = t;
+  ['toolCursor','toolLaser','toolPen','toolHL','toolErase'].forEach(id => document.getElementById(id).classList.remove('active'));
+  const map = { cursor:'toolCursor', laser:'toolLaser', pen:'toolPen', hl:'toolHL', erase:'toolErase' };
+  document.getElementById(map[t]).classList.add('active');
+  dCanvas.classList.toggle('drawing', t === 'pen' || t === 'hl' || t === 'erase');
+  if (t !== 'laser') laserDot.style.display = 'none';
+}
+
+document.addEventListener('pointermove', e => {
+  if (tool === 'laser') {
+    laserDot.style.display = 'block';
+    laserDot.style.left = e.clientX + 'px';
+    laserDot.style.top = e.clientY + 'px';
+  }
+  if (!isDrawing || !currentStroke) return;
+  currentStroke.pts.push({ x: e.clientX, y: e.clientY });
+  redrawStrokes();
+});
+dCanvas.addEventListener('pointerdown', e => {
+  if (tool !== 'pen' && tool !== 'hl' && tool !== 'erase') return;
+  isDrawing = true;
+  currentStroke = { mode: tool, color: penColor, pts: [{ x: e.clientX, y: e.clientY }] };
+  strokes.push(currentStroke);
+});
+window.addEventListener('pointerup', () => { isDrawing = false; currentStroke = null; });
+
+document.getElementById('toolCursor').onclick = () => setTool('cursor');
+document.getElementById('toolLaser').onclick = () => setTool('laser');
+document.getElementById('toolPen').onclick = () => setTool('pen');
+document.getElementById('toolHL').onclick = () => setTool('hl');
+document.getElementById('toolErase').onclick = () => setTool('erase');
+document.getElementById('toolUndo').onclick = () => { strokes.pop(); redrawStrokes(); };
+document.getElementById('toolClear').onclick = () => { strokes = []; redrawStrokes(); };
+document.querySelectorAll('.color-dot').forEach(dot => {
+  dot.onclick = () => {
+    document.querySelectorAll('.color-dot').forEach(d => d.classList.remove('active'));
+    dot.classList.add('active');
+    penColor = dot.dataset.color;
+  };
+});
+
+// --- Theme, Font & Controls Bindings ---
+function applyPrefs() {
+  document.documentElement.setAttribute('data-theme', state.theme || 'midnight');
+  document.documentElement.setAttribute('data-font', state.font || 'sans');
+  document.documentElement.style.setProperty('--font-size', (state.fontSize || 16) + 'px');
+  document.getElementById('themeSel').value = state.theme || 'midnight';
+  document.getElementById('fontSel').value = state.font || 'sans';
+  document.getElementById('soundBtn').classList.toggle('active', state.sound !== false);
+}
+document.getElementById('themeSel').onchange = e => { state.theme = e.target.value; applyPrefs(); saveState(); };
+document.getElementById('fontSel').onchange = e => { state.font = e.target.value; applyPrefs(); saveState(); };
+document.getElementById('fontInc').onclick = () => { state.fontSize = Math.min(22, (state.fontSize || 16) + 1); applyPrefs(); saveState(); };
+document.getElementById('fontDec').onclick = () => { state.fontSize = Math.max(13, (state.fontSize || 16) - 1); applyPrefs(); saveState(); };
+document.getElementById('soundBtn').onclick = () => { state.sound = !state.sound; applyPrefs(); saveState(); };
+document.getElementById('ttsBtn').onclick = speakCurrent;
+document.getElementById('formulasBtn').onclick = () => document.getElementById('formulasModal').classList.add('open');
+document.getElementById('statsBtn').onclick = openAnalytics;
+document.getElementById('topicSel').onchange = applyFilters;
+document.getElementById('filterSel').onchange = applyFilters;
+document.getElementById('modeSel').onchange = render;
+document.getElementById('viewSel').onchange = () => { render(); renderNavGrid(); };
+document.getElementById('toggleNavBtn').onclick = () => {
+  const ng = document.getElementById('navGrid');
+  ng.style.display = ng.style.display === 'none' ? 'grid' : 'none';
+};
+document.getElementById('shuffleBtn').onclick = () => {
+  for (let i = viewList.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [viewList[i], viewList[j]] = [viewList[j], viewList[i]];
+  }
+  curIdx = 0; renderNavGrid(); render();
+};
+document.getElementById('resetBtn').onclick = () => {
+  if (!confirm('Reset all saved answers, flags, and streaks?')) return;
+  state.answers = {}; state.flags = {}; state.srs = {}; state.streak = 0;
+  saveState(); updateStats(); renderNavGrid(); render();
+};
+
+// Keyboard Shortcuts
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') { setTool('cursor'); closeModal('statsModal'); closeModal('formulasModal'); }
+  if (e.key.toLowerCase() === 'l') setTool('laser');
+  if (e.key.toLowerCase() === 'p') setTool('pen');
+  if (e.key.toLowerCase() === 'h') setTool('hl');
+  if (document.getElementById('viewSel').value === 'single') {
+    if (e.key === 'ArrowRight' && curIdx < viewList.length - 1) { curIdx++; render(); renderNavGrid(); }
+    if (e.key === 'ArrowLeft' && curIdx > 0) { curIdx--; render(); renderNavGrid(); }
+    if (['a','b','c','d'].includes(e.key.toLowerCase())) {
+      const q = viewList[curIdx];
+      if (q) selectAnswer(q, e.key.toUpperCase());
+    }
+  }
+});
+
+// Init
+applyPrefs();
+initTopics();
+updateStats();
+renderNavGrid();
+render();
+</script>
+</body>
+</html>
